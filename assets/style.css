@@ -1482,7 +1482,17 @@ body.sanctuary .temple-portals > .temple-door .door-image img{
 .book-page-content th{
   color:#352d25!important;
 }
-.book-page-content p{margin:0 0 1.05em;max-width:none}
+.book-page-content p{
+  margin:0 0 1.05em;
+  max-width:none;
+  /* Poemas inteiros podem estar em um único parágrafo com muitas quebras de linha.
+     Permitir a fragmentação evita que o restante do poema desapareça da página. */
+  break-inside:auto!important;
+  page-break-inside:auto!important;
+  -webkit-column-break-inside:auto!important;
+  orphans:2;
+  widows:2;
+}
 .book-page-content h2,
 .book-page-content h3,
 .book-page-content h4{
@@ -1498,6 +1508,13 @@ body.sanctuary .temple-portals > .temple-door .door-image img{
 .book-page-content figure{
   break-inside:avoid;
   page-break-inside:avoid;
+}
+.book-page-content p{
+  break-inside:auto!important;
+  page-break-inside:auto!important;
+  -webkit-column-break-inside:auto!important;
+  orphans:2;
+  widows:2;
 }
 .book-page-content a{
   color:#79583b!important;
