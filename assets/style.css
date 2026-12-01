@@ -1420,3 +1420,7 @@ body.sanctuary .temple-portals > .temple-door .door-image img{
   .book-reader-viewport{scroll-behavior:auto;}
   .book-page-button{transition:none;}
 }
+
+/* Ajuste de paginação: páginas contíguas para que cada toque avance exatamente uma folha. */
+.book-page-content{column-gap:0 !important;column-rule:1px solid rgba(111,82,49,.22);}
+@media(max-width:700px){.book-page-content{column-gap:0 !important;}}
