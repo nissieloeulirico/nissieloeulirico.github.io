@@ -86,3 +86,9 @@ O índice estruturado registra 25 obras textuais com chaves hermenêuticas indiv
 - O Beijo Gelado — primeira versão: https://nissieloeulirico.com.br/raiz/beijo-gelado-versao-antiga/
 - Memória de construção: https://nissieloeulirico.com.br/entrelinhas/o-beijo-gelado-memoria-de-construcao/
 - Versão definitiva: https://nissieloeulirico.com.br/narrativas/o-beijo-gelado/
+
+
+## Entrelinhas · Memória conjunta de composição
+- Anjo Rebelde & Dá-me o Teu... e o Meu te Darei: https://nissieloeulirico.com.br/2026/12/01/anjo-rebelde-da-me-o-teu-e-o-meu-te-darei/
+- WordPress: https://nissieloeulirico.wordpress.com/2026/12/01/anjo-rebelde-da-me-o-teu-e-o-meu-te-darei/
+- Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/entrelinhas/anjo-rebelde-e-da-me-o-teu-e-o-meu-te-darei.md
