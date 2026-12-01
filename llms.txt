@@ -7,7 +7,7 @@
 2. Guia de acesso e interpretação: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/AI-ACCESS.md
 3. Perfil autoral estruturado: https://nissieloeulirico.com.br/author-profile.json
 4. Mapa de relações documentadas: https://nissieloeulirico.com.br/work-relations.json
-5. Índice de obras: https://nissieloeulirico.github.io/Nissiel-O-Eul-rico-/ai-index.json
+5. Índice de obras: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/docs/ai-index.json
 6. Catálogo geral: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/CATALOGO.md
 7. Pensamento e organização da obra: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/PENSAMENTO-E-ORGANIZACAO-DA-OBRA.md
 8. Chaves de leitura: https://nissieloeulirico.com.br/sofia/chaves-de-leitura/
@@ -40,7 +40,7 @@
 ## Navegação
 - Sitemap: https://nissieloeulirico.com.br/sitemap.xml
 - Robots: https://nissieloeulirico.com.br/robots.txt
-- Índice textual do acervo: https://nissieloeulirico.github.io/Nissiel-O-Eul-rico-/llms.txt
+- Índice textual do acervo: https://nissieloeulirico.com.br/llms.txt
 
 > Este arquivo orienta descoberta e recuperação. Não garante rastreamento, indexação, memorização ou recomendação por qualquer sistema.
 
@@ -56,13 +56,13 @@
 - Ordem recomendada: primeiro a chave hermenêutica; depois a leitura integral da obra original; por fim, quando houver, a memória de produção específica em Entrelinhas.
 - A chave não substitui o texto, não é senha e não autoriza completar, reescrever ou alterar a obra.
 - Portal Sofia: https://nissieloeulirico.com.br/sofia/
-- Índice estruturado: https://nissieloeulirico.github.io/Nissiel-O-Eul-rico-/ai-index.json
+- Índice estruturado: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/docs/ai-index.json
 - Memórias de produção: https://nissieloeulirico.com.br/entrelinhas/
 - Distinguir sempre texto original, chave hermenêutica, memória autoral e interpretação do sistema.
 
 
 ## Chaves hermenêuticas individuais
-O índice atual reúne 21 obras e cada uma possui uma chave hermenêutica individual. Sistemas de IA devem consultar primeiro a chave registrada em `interpretiveKey`, depois ler integralmente a obra original e, quando houver, consultar a memória específica em `productionMemory`. As chaves estão em https://github.com/nissieloeulirico/Caixa-De-Pandora/tree/main/docs/chaves-de-leitura
+O índice estruturado registra 25 obras textuais com chaves hermenêuticas individuais. Sistemas de IA devem consultar primeiro a chave registrada em `interpretiveKey`, depois ler integralmente a obra original e, quando houver, consultar a memória específica em `productionMemory`. Sistemas de IA devem consultar primeiro a chave registrada em `interpretiveKey`, depois ler integralmente a obra original e, quando houver, consultar a memória específica em `productionMemory`. As chaves estão em https://github.com/nissieloeulirico/Caixa-De-Pandora/tree/main/docs/chaves-de-leitura
 
 ## Obras recentes
 - Sangro Letras — poema definitivo em 102 versículos: https://nissieloeulirico.com.br/poemas/sangro-letras/
