@@ -1461,7 +1461,7 @@ body.sanctuary .temple-portals > .temple-door .door-image img{
   background-image:
     radial-gradient(ellipse at 18% 8%,rgba(255,255,255,.38),transparent 58%),
     repeating-linear-gradient(0deg,rgba(109,78,43,.018) 0,rgba(109,78,43,.018) 1px,transparent 1px,transparent 5px);
-  column-width:calc(100% - 80px);
+  column-width:760px;
   column-gap:80px;
   column-rule:1px solid #d5c6ae;
   column-fill:auto;
@@ -1554,7 +1554,7 @@ body.sanctuary .temple-portals > .temple-door .door-image img{
 @media(max-width:600px){
   .book-reader-shell{margin:1.4rem auto 2.4rem}
   .book-reader-viewport{height:72svh;min-height:420px}
-  .book-page-content{font-size:.96rem;line-height:1.72;column-width:calc(100% - 56px);column-gap:56px}
+  .book-page-content{font-size:.96rem;line-height:1.72;column-width:260px;column-gap:56px}
   .book-reader-controls{gap:7px}
   .book-page-button{padding:10px 9px;font-size:9px;letter-spacing:.04em}
   .book-page-status{font-size:10px}
