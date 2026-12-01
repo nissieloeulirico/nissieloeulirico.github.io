@@ -4,7 +4,8 @@
     var contents=Array.prototype.slice.call(document.querySelectorAll(".entry-content"));
 
     // A versão antiga de Pai de Família ainda não tinha um contêiner editorial.
-    document.querySelectorAll("body.chamber-raiz main").forEach(function(main){
+    document.querySelectorAll("main").forEach(function(main){
+      if(!window.location.pathname.startsWith("/raiz/")) return;
       if(main.querySelector(".entry-content")) return;
       var title=main.querySelector("h1");
       if(!title) return;
