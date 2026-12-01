@@ -64,6 +64,13 @@
       frame.appendChild(note);
       content.classList.add("book-page-content");
 
+      function configureColumns(){
+        var pageWidth=viewport.clientWidth;
+        if(!pageWidth) return;
+        var gap=pageWidth<=600?56:80;
+        content.style.columnGap=gap+"px";
+        content.style.columnWidth=Math.max(180,pageWidth-gap)+"px";
+      }
       function metrics(){
         var pageWidth=viewport.clientWidth;
         if(!pageWidth) return;
@@ -87,11 +94,11 @@
         if(e.key==="ArrowLeft"){e.preventDefault();turn(-1);}
       });
       if("ResizeObserver" in window){
-        new ResizeObserver(function(){viewport.scrollLeft=0;metrics();}).observe(viewport);
+        new ResizeObserver(function(){configureColumns();viewport.scrollLeft=0;metrics();}).observe(viewport);
       }else{
-        window.addEventListener("resize",function(){viewport.scrollLeft=0;metrics();});
+        window.addEventListener("resize",function(){configureColumns();viewport.scrollLeft=0;metrics();});
       }
-      requestAnimationFrame(function(){viewport.scrollLeft=0;metrics();});
+      requestAnimationFrame(function(){configureColumns();viewport.scrollLeft=0;metrics();});
     });
   }
   if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",initBookReader);
