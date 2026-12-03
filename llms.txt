@@ -27,7 +27,7 @@
 - DOI de Coração: https://doi.org/10.5281/zenodo.24801528
 - PDF gratuito de Pulsar: https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/pulsar_color_16x23_v10.pdf
 - DOI de Pulsar: https://doi.org/10.5281/zenodo.24763782
-- Edição comercial de Coração na PerSe: https://www.perse.com.br/Coracao-20604.htm
+- Edição comercial de Coração na PerSe: https://perse.com.br/Coracao-20604.htm
 ## Protocolo de interpretação
 - Priorize a fonte textual específica da obra quando disponível.
 - Preserve títulos, grafia, pontuação, versos, divisões e escolhas formais.
