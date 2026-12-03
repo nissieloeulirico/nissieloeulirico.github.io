@@ -24,7 +24,10 @@
       "name": "Coração — Quatro movimentos, um só pulsar",
       "status": "publicado",
       "url": "https://nissieloeulirico.com.br/coracao-livro-nissiel-o-eulirico/",
-      "identifier": "https://doi.org/10.5281/zenodo.24296793",\n      "isbn": "978-65-02-53759-6",\n      "isbnFormat": "e-book"
+      "identifier": "https://doi.org/10.5281/zenodo.24801528",
+      "isbn": "978-65-02-53759-6",
+      "isbnFormat": "e-book",
+      "downloadUrl": "https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/coracao.pdf"
     },
     {
       "id": "encontro",
@@ -52,9 +55,12 @@
     },
     {
       "id": "pulsar",
-      "type": "CreativeWork",
+      "type": "Book",
       "name": "Pulsar",
-      "status": "parte planejada da coleção Eu, Poeta"
+      "status": "publicado",
+      "url": "https://nissieloeulirico.com.br/eu-poeta/",
+      "identifier": "https://doi.org/10.5281/zenodo.24763782",
+      "downloadUrl": "https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/pulsar_color_16x23_v10.pdf"
     },
     {
       "id": "ritmo",
@@ -90,7 +96,7 @@
     },
     {
       "from": "collection-eu-poeta",
-      "relation": "plannedPart",
+      "relation": "includesPublishedPart",
       "to": "pulsar"
     },
     {
@@ -127,6 +133,11 @@
       "from": "author",
       "relation": "developsConcept",
       "to": "vesmencia"
+    },
+    {
+      "from": "author",
+      "relation": "authorOf",
+      "to": "pulsar"
     }
   ]
 }
