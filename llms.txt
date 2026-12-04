@@ -167,5 +167,6 @@ O índice estruturado registra 25 obras textuais com chaves hermenêuticas indiv
 - Amista (Era Lua De Sangue): https://nissieloeulirico.com.br/raiz/era-universo/personagens/amista-era-lua-de-sangue/
 - Nissiel: https://nissieloeulirico.com.br/raiz/era-universo/personagens/nissiel/
 - Calito — Deus Macaco: https://nissieloeulirico.com.br/raiz/era-universo/personagens/calito-deus-macaco/
+- Lua, Sonata das lagrimas: https://nissieloeulirico.com.br/raiz/era-universo/personagens/lua-sonata-das-lagrimas/
 - Arquivo documental: https://github.com/nissieloeulirico/Caixa-De-Pandora/tree/main/raizes/era-universo/personagens
 - Registros de trabalho preservados conforme enviados, sem revisão.
