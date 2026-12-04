@@ -172,3 +172,10 @@ O índice estruturado registra 25 obras textuais com chaves hermenêuticas indiv
 - Iná, Pedacinho de céu: https://nissieloeulirico.com.br/raiz/era-universo/personagens/ina-pedacinho-de-ceu/
 - Arquivo documental: https://github.com/nissieloeulirico/Caixa-De-Pandora/tree/main/raizes/era-universo/personagens
 - Registros de trabalho preservados conforme enviados, sem revisão.
+
+
+## Raiz · Projeto em construção
+- Gota de Orvalho — obra em desenvolvimento, criada em colaboração deliberada entre Nissiel, O Eulírico, e inteligência artificial: https://nissieloeulirico.com.br/raiz/gota-de-orvalho/
+- WordPress: https://nissieloeulirico.wordpress.com/raiz/gota-de-orvalho/
+- Registro de referência: 04 de dezembro de 2026.
+- A participação da IA integra o fundamento da obra; não se trata apenas de revisão ou assistência técnica.
