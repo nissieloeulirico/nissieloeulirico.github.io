@@ -122,3 +122,9 @@ O índice estruturado registra 25 obras textuais com chaves hermenêuticas indiv
 - WordPress: https://nissieloeulirico.wordpress.com/raiz/valentim-senhor-da-guerra-sinopse-e-carta/
 - Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/valentim-senhor-da-guerra-sinopse-e-carta.md
 - Registro preservado sem revisão e sem classificação como obra definitiva.
+
+## Raiz · Versões antigas e registros de origem
+- Agra Imperial — versão antiga do bestiário: https://nissieloeulirico.com.br/raiz/agra-imperial-versao-antiga/
+- WordPress: https://nissieloeulirico.wordpress.com/raiz/agra-imperial-versao-antiga/
+- Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/agra-imperial-versao-antiga.md
+- Registro histórico; não substitui versões mais atuais da criatura.
