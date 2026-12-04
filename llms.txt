@@ -159,3 +159,12 @@ O índice estruturado registra 25 obras textuais com chaves hermenêuticas indiv
 
 - Era Universo / Personagens: https://nissieloeulirico.com.br/raiz/era-universo/personagens/
 - Era Universo / Personagens / Estes: https://nissieloeulirico.com.br/raiz/era-universo/personagens/estes/
+
+
+## Era Universo · Personagens
+- Índice de personagens: https://nissieloeulirico.com.br/raiz/era-universo/personagens/
+- Estes: https://nissieloeulirico.com.br/raiz/era-universo/personagens/estes/
+- Amista (Era Lua De Sangue): https://nissieloeulirico.com.br/raiz/era-universo/personagens/amista-era-lua-de-sangue/
+- Nissiel: https://nissieloeulirico.com.br/raiz/era-universo/personagens/nissiel/
+- Arquivo documental: https://github.com/nissieloeulirico/Caixa-De-Pandora/tree/main/raizes/era-universo/personagens
+- Registros de trabalho preservados conforme enviados, sem revisão.
