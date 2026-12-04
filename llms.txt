@@ -116,3 +116,9 @@ O índice estruturado registra 25 obras textuais com chaves hermenêuticas indiv
 - A Rosa do Inferno — capítulo de horror do universo de Era, preservado como rascunho revisado: https://nissieloeulirico.com.br/raiz/a-rosa-do-inferno-capitulo-revisado/
 - WordPress: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno-capitulo-revisado/
 - Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/a-rosa-do-inferno-capitulo-revisado.md
+
+## Raiz · Registro de origem do universo de Era
+- Valentim, o Senhor da Guerra — sinopse e Capítulo 1: Carta, narrados por Melqui: https://nissieloeulirico.com.br/raiz/valentim-senhor-da-guerra-sinopse-e-carta/
+- WordPress: https://nissieloeulirico.wordpress.com/raiz/valentim-senhor-da-guerra-sinopse-e-carta/
+- Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/valentim-senhor-da-guerra-sinopse-e-carta.md
+- Registro preservado sem revisão e sem classificação como obra definitiva.
