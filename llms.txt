@@ -104,3 +104,9 @@ O índice estruturado registra 25 obras textuais com chaves hermenêuticas indiv
 - Divina Aventura — narrativa mitológica antiga, documento de origem preservado sem revisão: https://nissieloeulirico.com.br/raiz/divina-aventura-eco-antigo/
 - Arquivo Raiz: https://nissieloeulirico.com.br/raiz/
 - Fontes Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/o-comeco-eco-antigo.md · https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/divina-aventura-eco-antigo.md
+
+
+## Raiz · Eco antigo
+- Homem elegante — Desperta, narrativa Dark Horror preservada sem revisão: https://nissieloeulirico.com.br/raiz/homem-elegante-eco-antigo/
+- WordPress: https://nissieloeulirico.wordpress.com/raiz/homem-elegante-eco-antigo/
+- Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/homem-elegante-eco-antigo.md
