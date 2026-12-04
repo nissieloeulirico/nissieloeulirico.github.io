@@ -152,3 +152,5 @@ O índice estruturado registra 25 obras textuais com chaves hermenêuticas indiv
 - Era Universo — rascunhos sobre os sistemas da coletânea Era: https://nissieloeulirico.com.br/raiz/era-universo/
 - Arquivo de trabalho: https://github.com/nissieloeulirico/Caixa-De-Pandora/tree/main/raizes/era-universo/
 - As descrições estão sujeitas a mudanças.
+
+- Era Universo / Animais — fichas de Agra Imperial e Agra Absinta: https://nissieloeulirico.com.br/raiz/era-universo/animais/
