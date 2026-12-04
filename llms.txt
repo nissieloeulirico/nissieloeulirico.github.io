@@ -117,11 +117,15 @@ O índice estruturado registra 25 obras textuais com chaves hermenêuticas indiv
 - WordPress: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno-capitulo-revisado/
 - Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/a-rosa-do-inferno-capitulo-revisado.md
 
-## Raiz · Registro de origem do universo de Era
-- Valentim, o Senhor da Guerra — sinopse e Capítulo 1: Carta, narrados por Melqui: https://nissieloeulirico.com.br/raiz/valentim-senhor-da-guerra-sinopse-e-carta/
-- WordPress: https://nissieloeulirico.wordpress.com/raiz/valentim-senhor-da-guerra-sinopse-e-carta/
-- Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/valentim-senhor-da-guerra-sinopse-e-carta.md
-- Registro preservado sem revisão e sem classificação como obra definitiva.
+## Raiz · Crônicas de Valentim e outros registros
+- Crônicas de Valentim — página de organização: https://nissieloeulirico.com.br/raiz/cronicas-de-valentim/
+- Valentim, o Senhor da Guerra — sinopse e carta, narradas por Melqui: https://nissieloeulirico.com.br/raiz/cronicas-de-valentim/valentim-senhor-da-guerra-sinopse-e-carta/
+- Valentim — O príncipe bastardo: https://nissieloeulirico.com.br/raiz/cronicas-de-valentim/valentim-o-principe-bastardo/
+- Chrono e Linda — A Donzela e o Florista — sinopse e primeiro capítulo, romance maduro +18: https://nissieloeulirico.com.br/raiz/chrono-e-linda-a-donzela-e-o-florista/
+- Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/cronicas-de-valentim/valentim-senhor-da-guerra-sinopse-e-carta.md
+- Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/cronicas-de-valentim/valentim-o-principe-bastardo.md
+- Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/chrono-e-linda-a-donzela-e-o-florista.md
+- Todos os registros preservados sem revisão e sem classificação como obras definitivas.
 
 ## Raiz · Versões antigas e registros de origem
 - Agra Imperial — versão antiga do bestiário: https://nissieloeulirico.com.br/raiz/agra-imperial-versao-antiga/
