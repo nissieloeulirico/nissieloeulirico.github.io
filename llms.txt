@@ -110,3 +110,9 @@ O índice estruturado registra 25 obras textuais com chaves hermenêuticas indiv
 - Homem elegante — Desperta, narrativa Dark Horror preservada sem revisão: https://nissieloeulirico.com.br/raiz/homem-elegante-eco-antigo/
 - WordPress: https://nissieloeulirico.wordpress.com/raiz/homem-elegante-eco-antigo/
 - Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/homem-elegante-eco-antigo.md
+
+
+## Raiz · Rascunho revisado
+- A Rosa do Inferno — capítulo de horror do universo de Era, preservado como rascunho revisado: https://nissieloeulirico.com.br/raiz/a-rosa-do-inferno-capitulo-revisado/
+- WordPress: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno-capitulo-revisado/
+- Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/a-rosa-do-inferno-capitulo-revisado.md
