@@ -97,3 +97,10 @@ O índice estruturado registra 25 obras textuais com chaves hermenêuticas indiv
 - Índice de memórias: https://nissieloeulirico.com.br/entrelinhas/
 - Memória conjunta: Anjo Rebelde & Dá-me o Teu... e o Meu te Darei (registrada no índice de Entrelinhas).
 - Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/entrelinhas/anjo-rebelde-e-da-me-o-teu-e-o-meu-te-darei.md
+
+
+## Raiz · Ecos antigos
+- O Começo — cosmogonia antiga, documento de origem preservado sem revisão: https://nissieloeulirico.com.br/raiz/o-comeco-eco-antigo/
+- Divina Aventura — narrativa mitológica antiga, documento de origem preservado sem revisão: https://nissieloeulirico.com.br/raiz/divina-aventura-eco-antigo/
+- Arquivo Raiz: https://nissieloeulirico.com.br/raiz/
+- Fontes Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/o-comeco-eco-antigo.md · https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/divina-aventura-eco-antigo.md
