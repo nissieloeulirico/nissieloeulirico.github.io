@@ -146,3 +146,9 @@ O índice estruturado registra 25 obras textuais com chaves hermenêuticas indiv
 - Capítulo 2 — Aquela que ama!: https://nissieloeulirico.com.br/raiz/dois-em-um/capitulo-2-aquela-que-ama/
 - Fonte Markdown: https://github.com/nissieloeulirico/Caixa-De-Pandora/tree/main/raizes/dois-em-um/
 - Registro preservado sem revisão literária; obra em desenvolvimento.
+
+
+## Raiz · Era Universo
+- Era Universo — rascunhos sobre os sistemas da coletânea Era: https://nissieloeulirico.com.br/raiz/era-universo/
+- Arquivo de trabalho: https://github.com/nissieloeulirico/Caixa-De-Pandora/tree/main/raizes/era-universo/
+- As descrições estão sujeitas a mudanças.
