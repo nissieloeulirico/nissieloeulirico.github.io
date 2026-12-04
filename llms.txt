@@ -138,3 +138,11 @@ O índice estruturado registra 25 obras textuais com chaves hermenêuticas indiv
 - WordPress: https://nissieloeulirico.wordpress.com/raiz/o-anjo-e-a-donzela/
 - Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/o-anjo-e-a-donzela.md
 - Narrativa preservada conforme enviada, sem revisão.
+
+
+## Raiz · Dois em um
+- Dois em um — projeto de livro inacabado, com sinopse e capítulos: https://nissieloeulirico.com.br/raiz/dois-em-um/
+- Capítulo 1 — Aquele que luta?: https://nissieloeulirico.com.br/raiz/dois-em-um/capitulo-1-aquele-que-luta/
+- Capítulo 2 — Aquela que ama!: https://nissieloeulirico.com.br/raiz/dois-em-um/capitulo-2-aquela-que-ama/
+- Fonte Markdown: https://github.com/nissieloeulirico/Caixa-De-Pandora/tree/main/raizes/dois-em-um/
+- Registro preservado sem revisão literária; obra em desenvolvimento.
