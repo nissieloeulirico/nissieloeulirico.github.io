@@ -224,5 +224,6 @@ O índice estruturado registra 25 obras textuais com chaves hermenêuticas indiv
 - Sinopse e ordem dos capítulos no README: https://github.com/nissieloeulirico/Caixa-De-Pandora/tree/main/raizes/era-classica-valentim/
 - Capítulo 4: https://nissieloeulirico.com.br/raiz/era-classica-valentim/capitulo-4/
 - Capítulo 5 — Tito: https://nissieloeulirico.com.br/raiz/era-classica-valentim/capitulo-5-tito/
-- Fontes Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/era-classica-valentim/capitulo-4.md · https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/era-classica-valentim/capitulo-5-tito.md
+- Capítulo 6: https://nissieloeulirico.com.br/raiz/era-classica-valentim/capitulo-6/
+- Fontes Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/era-classica-valentim/capitulo-4.md · https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/era-classica-valentim/capitulo-5-tito.md · https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/era-classica-valentim/capitulo-6.md
 - Projeto separado de Crônicas de Valentim. Os Capítulos 1 a 3 ainda precisam ser reintegrados em texto integral.
