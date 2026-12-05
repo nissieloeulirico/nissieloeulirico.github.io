@@ -206,3 +206,8 @@ O índice estruturado registra 25 obras textuais com chaves hermenêuticas indiv
 - Capítulo 1, Parte 1 — O Perdedor e a Bailarina: https://nissieloeulirico.com.br/raiz/era-divina/capitulo-1-parte-1-o-perdedor-e-a-bailarina/
 - Profecia: https://nissieloeulirico.com.br/raiz/era-divina/capitulo-1-profecia/
 - Capítulo 1, Parte 2 — Demônios: https://nissieloeulirico.com.br/raiz/era-divina/capitulo-1-parte-2-demonios/
+
+
+## Era Divina — texto independente
+- A criação — Segundo contam os Alvinos: https://nissieloeulirico.com.br/raiz/era-divina/a-criacao-segundo-contam-os-alvinos/
+- Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/era-divina/a-criacao-segundo-contam-os-alvinos.md
