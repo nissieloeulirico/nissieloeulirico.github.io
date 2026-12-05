@@ -211,3 +211,8 @@ O índice estruturado registra 25 obras textuais com chaves hermenêuticas indiv
 ## Era Divina — texto independente
 - A criação — Segundo contam os Alvinos: https://nissieloeulirico.com.br/raiz/era-divina/a-criacao-segundo-contam-os-alvinos/
 - Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/era-divina/a-criacao-segundo-contam-os-alvinos.md
+
+
+## Era Divina — narrativa independente
+- Início — O Trapaceiro: https://nissieloeulirico.com.br/raiz/era-divina/inicio-o-trapaceiro/
+- Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/era-divina/inicio-o-trapaceiro.md
