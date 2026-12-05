@@ -197,12 +197,3 @@ O índice estruturado registra 25 obras textuais com chaves hermenêuticas indiv
 ## Gota de Orvalho
 - Registro: https://nissieloeulirico.com.br/raiz/gota-de-orvalho/
 - Capítulos integrais: https://nissieloeulirico.com.br/raiz/gota-de-orvalho/o-criador-e-a-criatura/ ; https://nissieloeulirico.com.br/raiz/gota-de-orvalho/a-pulsar/ ; https://nissieloeulirico.com.br/raiz/gota-de-orvalho/lugar/ ; https://nissieloeulirico.com.br/raiz/gota-de-orvalho/espaco-vazio/
-
-
-## Era Divina · Raiz / projeto em construção
-- Página principal: https://nissieloeulirico.com.br/raiz/era-divina/
-- WordPress: https://nissieloeulirico.wordpress.com/raiz/era-divina/
-- Capítulo 0 — A Incapaz: https://nissieloeulirico.com.br/raiz/era-divina/capitulo-0-o-inutil/
-- Capítulo 2 — O Perdedor e a Bailarina: https://nissieloeulirico.com.br/raiz/era-divina/capitulo-2-o-perdedor-e-a-bailarina/
-- Capítulo 3 — Iluminados e Anátema, o Filho da Violência: https://nissieloeulirico.com.br/raiz/era-divina/capitulo-3-iluminados-e-anatema/
-- Arquivo integral: https://github.com/nissieloeulirico/Caixa-De-Pandora/tree/main/raizes/era-divina/
