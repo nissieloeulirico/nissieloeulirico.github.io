@@ -253,3 +253,11 @@ O índice estruturado registra 25 obras textuais com chaves hermenêuticas indiv
 - Segundo texto: Meninas Medrosas: https://nissieloeulirico.com.br/raiz/a-rosa-do-inferno/ato-1/meninas-medrosas/
 - Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/a-rosa-do-inferno/ato-1/meninas-medrosas.md
 - A estrutura usa Atos, não capítulos. Preservar a ordem e o texto original.
+
+
+## A Rosa do Inferno — Ato 1: O início do fim
+- Ordem: Páginas do diário — O Pai; Meninas Medrosas; O início do fim — A Mãe; Aquela que se curva — Irene.
+- Índice WordPress: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/
+- O início do fim — A Mãe: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/o-inicio-do-fim/
+- Aquela que se curva — Irene: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/aquela-que-se-curva/
+- A estrutura é composta por Atos e textos internos, não por capítulos.
