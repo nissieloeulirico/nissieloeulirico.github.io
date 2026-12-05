@@ -245,3 +245,11 @@ O índice estruturado registra 25 obras textuais com chaves hermenêuticas indiv
 - Página no site técnico: https://nissieloeulirico.com.br/raiz/a-rosa-do-inferno/
 - Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/a-rosa-do-inferno/README.md
 - Preservar o texto conforme enviado, sem revisão literária. Não confundir com o antigo registro “A Rosa do Inferno — capítulo revisado”.
+
+
+## A Rosa do Inferno — Ato 1
+- Índice do Ato 1: https://nissieloeulirico.com.br/raiz/a-rosa-do-inferno/ato-1/
+- Primeiro texto: Páginas do diário — O Pai.
+- Segundo texto: Meninas Medrosas: https://nissieloeulirico.com.br/raiz/a-rosa-do-inferno/ato-1/meninas-medrosas/
+- Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/a-rosa-do-inferno/ato-1/meninas-medrosas.md
+- A estrutura usa Atos, não capítulos. Preservar a ordem e o texto original.
