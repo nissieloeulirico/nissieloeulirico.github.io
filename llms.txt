@@ -230,3 +230,10 @@ O índice estruturado registra 25 obras textuais com chaves hermenêuticas indiv
 - Capítulo 6: https://nissieloeulirico.com.br/raiz/era-classica-valentim/capitulo-6/
 - Fontes Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/era-classica-valentim/capitulo-1.md · https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/era-classica-valentim/capitulo-2.md · https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/era-classica-valentim/capitulo-3.md · https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/era-classica-valentim/capitulo-4.md · https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/era-classica-valentim/capitulo-5-tito.md · https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/era-classica-valentim/capitulo-6.md
 - Projeto separado de Crônicas de Valentim. Os Capítulos 1 a 6 estão organizados em ordem.
+
+
+## Raiz · Livro em construção
+- A Rosa do Inferno — livro de drama dark fantasy, romance realista e sobrenatural, sobre Afrodite, Irene e Hannah: https://nissieloeulirico.com.br/raiz/a-rosa-do-inferno/
+- WordPress: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/
+- Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/a-rosa-do-inferno/README.md
+- Obra distinta de “A Rosa do Inferno — capítulo revisado”, preservado separadamente como registro antigo.
