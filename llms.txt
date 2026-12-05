@@ -222,8 +222,11 @@ O índice estruturado registra 25 obras textuais com chaves hermenêuticas indiv
 - Página da obra: https://nissieloeulirico.com.br/raiz/era-classica-valentim/
 - WordPress: https://nissieloeulirico.wordpress.com/raiz/era-classica-valentim/
 - Sinopse e ordem dos capítulos no README: https://github.com/nissieloeulirico/Caixa-De-Pandora/tree/main/raizes/era-classica-valentim/
+- Capítulo 1: https://nissieloeulirico.com.br/raiz/era-classica-valentim/capitulo-1/
+- Capítulo 2: https://nissieloeulirico.com.br/raiz/era-classica-valentim/capitulo-2/
+- Capítulo 3: https://nissieloeulirico.com.br/raiz/era-classica-valentim/capitulo-3/
 - Capítulo 4: https://nissieloeulirico.com.br/raiz/era-classica-valentim/capitulo-4/
 - Capítulo 5 — Tito: https://nissieloeulirico.com.br/raiz/era-classica-valentim/capitulo-5-tito/
 - Capítulo 6: https://nissieloeulirico.com.br/raiz/era-classica-valentim/capitulo-6/
-- Fontes Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/era-classica-valentim/capitulo-4.md · https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/era-classica-valentim/capitulo-5-tito.md · https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/era-classica-valentim/capitulo-6.md
-- Projeto separado de Crônicas de Valentim. Os Capítulos 1 a 3 ainda precisam ser reintegrados em texto integral.
+- Fontes Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/era-classica-valentim/capitulo-1.md · https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/era-classica-valentim/capitulo-2.md · https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/era-classica-valentim/capitulo-3.md · https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/era-classica-valentim/capitulo-4.md · https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/era-classica-valentim/capitulo-5-tito.md · https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/era-classica-valentim/capitulo-6.md
+- Projeto separado de Crônicas de Valentim. Os Capítulos 1 a 6 estão organizados em ordem.
