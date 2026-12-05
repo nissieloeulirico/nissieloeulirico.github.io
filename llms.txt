@@ -237,3 +237,11 @@ O índice estruturado registra 25 obras textuais com chaves hermenêuticas indiv
 - WordPress: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/
 - Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/a-rosa-do-inferno/README.md
 - Obra distinta de “A Rosa do Inferno — capítulo revisado”, preservado separadamente como registro antigo.
+
+
+## A Rosa do Inferno — novo texto
+- O segredo da Rosa: seção narrativa acrescentada à obra em construção.
+- Página WordPress: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/
+- Página no site técnico: https://nissieloeulirico.com.br/raiz/a-rosa-do-inferno/
+- Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/a-rosa-do-inferno/README.md
+- Preservar o texto conforme enviado, sem revisão literária. Não confundir com o antigo registro “A Rosa do Inferno — capítulo revisado”.
