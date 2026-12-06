@@ -86,4 +86,37 @@
 <img class="sanctuary-emblem" src="/assets/wordpress-images/2a363a209b273ba3ab32.png" alt="Emblema de Nissiel, O Eulírico">
 </main>
 <footer class="site-footer"><div class="foot-title">Nissiel, O Eulírico</div><p>Entre o pensamento e a palavra.<br>Acervo literário independente de Tiago da Silva Santos.</p><p><a href="/sobre-o-autor/">Sobre o autor</a> · <a href="/portais/">Portais e Registros</a> · <a href="https://orcid.org/0009-0008-3172-7743" target="_blank" rel="noopener">ORCID</a></p><p>© 2026 Nissiel, O Eulírico. Todos os direitos reservados.</p></footer>
+<script>
+(function(){
+  if(window.__nissielTempleDoorViewerInstalled)return;
+  window.__nissielTempleDoorViewerInstalled=true;
+  var box=document.createElement('div');
+  box.className='temple-door-lightbox';
+  box.setAttribute('role','dialog');
+  box.setAttribute('aria-modal','true');
+  box.setAttribute('aria-label','Visualização da porta de entrada');
+  box.innerHTML='<button class="temple-door-lightbox-close" type="button" aria-label="Fechar visualização">×</button><div class="temple-door-lightbox-content"><img alt=""><a class="temple-door-enter" href="#">Adentrar o mundo</a></div>';
+  document.body.appendChild(box);
+  var image=box.querySelector('img'),enter=box.querySelector('.temple-door-enter'),close=box.querySelector('button'),previous=null;
+  function hide(){box.classList.remove('is-open');document.body.classList.remove('temple-door-lightbox-active');image.removeAttribute('src');enter.removeAttribute('href');if(previous)previous.focus();}
+  close.addEventListener('click',hide);
+  box.addEventListener('click',function(e){if(e.target===box)hide();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&box.classList.contains('is-open'))hide();});
+  document.addEventListener('click',function(e){
+    var door=e.target.closest('.temple-portals .temple-door');
+    if(!door)return;
+    var img=door.querySelector('.door-image img');
+    if(!img)return;
+    e.preventDefault();
+    previous=door;
+    image.src=img.currentSrc||img.src;
+    image.alt=img.alt||'Imagem da porta de entrada';
+    enter.href=door.href;
+    enter.textContent=door.classList.contains('door-pandora')?'Adentrar os portais':door.classList.contains('door-relicario')?'Adentrar o relicário':'Adentrar o mundo';
+    box.classList.add('is-open');
+    document.body.classList.add('temple-door-lightbox-active');
+    close.focus();
+  });
+})();
+</script>
 </body></html>
