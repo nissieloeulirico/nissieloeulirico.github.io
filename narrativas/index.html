@@ -18,9 +18,9 @@
   close.addEventListener('click',hide);
   box.addEventListener('click',function(e){if(e.target===box)hide();});
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&box.classList.contains('is-open'))hide();});
-  document.addEventListener('click',function(e){
-    var door=e.target.closest('.temple-portals > .temple-door,.lyric-paths > .lyric-path,.onirico-paths > .onirico-path,.world-paths > .world-path');
-    if(!door)return;
+  function openDoor(e){
+    var door=e.target.closest('.temple-portals .temple-door,.lyric-paths .lyric-path,.onirico-paths .onirico-path,.world-paths .world-path');
+    if(!door)return false;
     var img=door.querySelector('.door-image img, img');
     var cap=door.querySelector('.door-caption');
     var copy=door.querySelector('.onirico-path-copy,.world-path-copy,.lyric-path-copy');
@@ -31,7 +31,7 @@
     var label=(small?small.textContent:'').trim();
     if(label.indexOf('·')>=0)label=label.split('·').slice(1).join('·').trim();
     var name=(heading?heading.textContent:'').trim()||label||'Caminho de entrada';
-    e.preventDefault();e.stopPropagation();e.stopImmediatePropagation();
+    e.preventDefault();e.stopPropagation();
     previous=door;
     if(img&&img.getAttribute('src')){image.src=img.currentSrc||img.src;image.alt=img.alt||name;image.hidden=false;}else{image.removeAttribute('src');image.hidden=true;}
     kicker.textContent=label||'Caminho de travessia';title.textContent=name;
@@ -39,6 +39,15 @@
     enter.textContent=action?action.textContent.trim().replace(/\s*↗\s*$/,''):('Adentrar '+name);
     enter.href=door.href;
     box.classList.add('is-open');document.body.classList.add('path-entry-active');close.focus();
+    return true;
+  }
+  document.addEventListener('pointerup',function(e){
+    if(e.pointerType==='mouse'&&e.button!==0)return;
+    openDoor(e);
+  },true);
+  document.addEventListener('click',function(e){
+    if(e.detail===0)openDoor(e);
+    else if(e.target.closest('.temple-portals .temple-door,.lyric-paths .lyric-path,.onirico-paths .onirico-path,.world-paths .world-path'))e.preventDefault();
   },true);
 })();
 </script>
