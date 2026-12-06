@@ -222,12 +222,12 @@ body.chamber.chamber-narrativas .site-content{
 
 /* O fundo diurno pertence ao Mundo Lírico, não ao Templo Central. */
 body.chamber.chamber-mundo-lirico{
-  background-color:#171018;
+  background-color:#0b090e;
   background-image:
-    linear-gradient(180deg,rgba(13,9,15,.18) 0%,rgba(18,11,18,.34) 48%,rgba(16,13,19,.72) 100%),
-    url("/assets/images/world-lyrico.webp");
+    linear-gradient(180deg,rgba(9,7,11,.32),rgba(16,13,19,.55) 86%),
+    url("https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/11/jardim-das-palavras.png");
   background-size:cover;
-  background-position:center top;
+  background-position:center center;
   background-repeat:no-repeat;
   background-attachment:fixed;
 }
