@@ -204,7 +204,7 @@ body.chamber.chamber-narrativas{
   background-image:
     linear-gradient(180deg,rgba(7,10,18,.28) 0%,rgba(10,13,23,.42) 48%,rgba(10,12,20,.66) 100%),
     url("/assets/images/world-onirico.webp") !important;
-  background-size:cover !important;
+  background-size:100% auto !important;
   background-position:center top !important;
   background-repeat:no-repeat !important;
   background-attachment:fixed !important;
