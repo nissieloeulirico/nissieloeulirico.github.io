@@ -1773,3 +1773,5 @@ body.chamber-work-reading .site-content > .entry-content a{color:#76542e!importa
 @media(max-width:600px){
   body.chamber-work-reading .site-content > .entry-content{margin-top:1.25rem;padding:1.6rem 1.15rem}
 }
+
+.tasting-card-text-only .tasting-copy{grid-column:1/-1;min-width:0}
