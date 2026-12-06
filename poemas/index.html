@@ -67,6 +67,19 @@ body.chamber-mundo-lirico{background-color:#171018!important;background-image:li
 .lyric-path-salmos .lyric-path-copy p{margin:0;color:#d8cdbd;font:12px/1.7 var(--sans)}
 @media(max-width:760px){.lyric-path-salmos .door-caption{gap:5px;padding:clamp(12px,3.5vw,18px)}.lyric-path-salmos .door-caption p{font-size:clamp(10px,2.9vw,12px);line-height:1.4}}
 
+/* Anfiteatro do Eco: imagem e legenda seguem a composição das portas do Templo Central. */
+.lyric-path-music{display:flex;flex-direction:column;overflow:hidden;border:1px solid rgba(213,188,141,.58);background:rgba(13,10,16,.96);box-shadow:0 14px 34px rgba(0,0,0,.38)}
+.lyric-path-music .door-image{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;background:#09070c}
+.lyric-path-music .door-image img{position:absolute;inset:0;display:block;width:100%;height:100%;max-width:none;max-height:none;object-fit:cover;object-position:center;margin:0;padding:0}
+.lyric-path-music .door-caption{position:absolute;inset:auto 0 0;z-index:2;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:clamp(5px,.8vw,9px);width:100%;box-sizing:border-box;padding:clamp(13px,2.1vw,24px);background:linear-gradient(180deg,rgba(5,4,8,0) 0%,rgba(5,4,8,.48) 23%,rgba(5,4,8,.91) 62%,rgba(5,4,8,.96) 100%);color:#f3e7d4;text-align:left;text-shadow:0 2px 9px rgba(0,0,0,.95)}
+.lyric-path-music .door-index{display:block;color:#e7c990;font:600 clamp(9px,.78vw,11px)/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase}
+.lyric-path-music .door-caption strong{display:block;max-width:100%;color:#fff0d8;font:400 clamp(1rem,1.7vw,1.35rem)/1.18 var(--serif);letter-spacing:.035em}
+.lyric-path-music .door-caption p{display:block;max-width:62ch;margin:0;color:#f0e5d6;font:clamp(10px,.82vw,12px)/1.45 var(--sans)}
+.lyric-path-music .door-action{display:inline-block;margin-top:2px;padding-bottom:3px;border-bottom:1px solid rgba(231,201,144,.72);color:#e7c990;font:9px/1.5 var(--sans);letter-spacing:.17em;text-transform:uppercase}
+.lyric-path-music .lyric-path-copy{padding:14px 18px 17px}
+.lyric-path-music .lyric-path-copy p{margin:0;color:#d8cdbd;font:12px/1.7 var(--sans)}
+@media(max-width:760px){.lyric-path-music .door-caption{gap:5px;padding:clamp(12px,3.5vw,18px)}.lyric-path-music .door-caption p{font-size:clamp(10px,2.9vw,12px);line-height:1.4}}
+
 
 </style>
 </head>
@@ -83,7 +96,7 @@ body.chamber-mundo-lirico{background-color:#171018!important;background-image:li
 <nav class="lyric-paths" aria-label="Caminhos do Mundo Lírico">
 <a class="lyric-path lyric-path-featured lyric-path-poems" href="/poemas/poemas/" aria-label="Percorrer o Vale do Sentir e entrar no acervo de poemas"><div class="door-image"><img src="https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/vale-do-sentir.jpg" alt="Soldado ferido apoiado em sua espada diante de um vale de batalha ao entardecer" loading="lazy"><div class="door-caption"><small class="door-index">Primeiro caminho · Vale do Sentir</small><strong>O SENTIR · A EXPRESSÃO</strong><p>Nem toda batalha acontece sob o som de espadas. Algumas são travadas em silêncio, dentro de nós.</p><span class="door-action">Adentrar o Vale do Sentir ↗</span></div></div><div class="lyric-path-copy"><p>Entre o amor e a perda, a fé e a dúvida, o desejo e a renúncia, cada verso guarda as marcas de uma existência que insiste em se expressar. Aqui, até as cicatrizes têm voz.</p></div></a>
 <a class="lyric-path lyric-path-salmos" href="/salmos/" aria-label="Percorrer o Cemitério das Vozes e entrar no acervo de salmos"><div class="door-image"><img src="https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/cemiterio-das-vozes.png" alt="Cemitério antigo e monumental sob a luz da lua, com lápides, ciprestes, esculturas cobertas de musgo, rosas, névoa e uma capela iluminada ao fundo" loading="lazy"><div class="door-caption"><small class="door-index">Segundo caminho · Cemitério das Vozes</small><strong>O SILÊNCIO · A PERMANÊNCIA</strong><p>Onde o homem se silencia, mas sua existência ainda ecoa.</p><span class="door-action">Adentrar o Cemitério das Vozes ↗</span></div></div><div class="lyric-path-copy"><p>Entre a despedida e a memória, a súplica e a esperança, os salmos dão voz ao que permanece quando as palavras parecem terminar.</p></div></a>
-<a class="lyric-path" href="/musicas/"><img src="/assets/wordpress-images/8d381da7e5221cecc6d5.png" alt="Instrumentos e partitura, identidade visual de Músicas"><div class="lyric-path-copy"><small>Terceiro caminho</small><h2>Músicas</h2><p>Quando a palavra deixa a página e ganha voz, ritmo e melodia.</p><span>Adentrar o acervo musical ↗</span></div></a>
+<a class="lyric-path lyric-path-music" href="/musicas/" aria-label="Percorrer o Anfiteatro do Eco e entrar no acervo musical"><div class="door-image"><img src="https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/file_000000008bfc820ebc87afa3060a5273.png" alt="Anfiteatro greco-romano antigo, abandonado e parcialmente destruído, com arquibancadas de pedra em ruínas e vegetação sob a luz clara do dia" loading="lazy"><div class="door-caption"><small class="door-index">Terceiro caminho · Anfiteatro do Eco</small><strong>O SOM · A PERMANÊNCIA</strong><p>Há vozes que não precisam de presença para continuar sendo ouvidas.</p><span class="door-action">Adentrar o Anfiteatro do Eco ↗</span></div></div><div class="lyric-path-copy"><p>Entre pedras antigas e ecos invisíveis, a música encontra seu lugar. Aquilo que um dia foi sentido transforma-se em som, atravessa o tempo e alcança ouvidos que talvez jamais conheçam sua origem.</p></div></a>
 </nav>
 <div class="lyric-return"><a href="/">← Retornar ao Templo Central</a></div>
 </section>
