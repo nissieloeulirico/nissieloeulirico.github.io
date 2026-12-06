@@ -15,17 +15,17 @@
 .bestiary-intro h1{font:400 clamp(2.7rem,7vw,5rem) var(--serif);color:#f0e5d2;margin:12px 0}
 .bestiary-subtitle{font:11px var(--sans);letter-spacing:.24em;text-transform:uppercase;color:#c8a66f}
 .bestiary-intro p{max-width:700px;margin:22px auto 0;color:#d4c7b6;font:14px/1.9 var(--sans)}
-.creature-list{display:grid;grid-template-columns:1fr;gap:26px;max-width:900px;margin:0 auto}
+.creature-list{display:grid;grid-template-columns:1fr;gap:20px;max-width:900px;margin:0 auto}
 .creature-card{display:grid;grid-template-columns:minmax(150px,220px) minmax(0,1fr);gap:clamp(1rem,3vw,2rem);align-items:center;padding:1.25rem 0;border-top:1px solid rgba(197,163,111,.3);background:transparent}
-.creature-cover{display:block;min-width:0}.creature-card img{width:100%;height:auto;max-height:340px;object-fit:contain;display:block;border:1px solid rgba(197,163,111,.3);box-shadow:0 8px 24px rgba(0,0,0,.28)}
-.creature-copy{padding:clamp(20px,4vw,34px);display:flex;flex-direction:column;justify-content:center}
-.creature-copy small{font:9px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:#c7a36b}
-.creature-copy h2{font:400 clamp(1.5rem,3vw,2rem) var(--serif);color:#f0e5d2;margin:0 0 12px}.creature-copy h2 a{color:inherit;text-decoration:none}
-.creature-copy p{font:13px/1.9 var(--sans);color:#d0c4b2;margin:0 0 18px}
-
+.creature-cover{display:block;min-width:0}
+.creature-card img{width:100%;height:auto;max-height:340px;object-fit:contain;display:block;border:1px solid rgba(197,163,111,.3);box-shadow:0 8px 24px rgba(0,0,0,.28)}
+.creature-copy{padding:0;display:flex;flex-direction:column;justify-content:center}
+.creature-copy h2{font:400 clamp(1.5rem,3vw,2rem) var(--serif);color:#f0e5d2;margin:0 0 12px}
+.creature-copy h2 a{color:inherit;text-decoration:none}
+.creature-copy p{font:13px/1.9 var(--sans);color:#d0c4b2;margin:0}
 .bestiary-return{display:flex;justify-content:center;margin:38px auto 0;gap:12px;flex-wrap:wrap}
 .bestiary-return a{display:inline-block;padding:12px 20px;border:1px solid rgba(197,163,111,.38);color:#e0c89f!important;font:10px var(--sans);letter-spacing:.15em;text-transform:uppercase;text-decoration:none}
-@media(max-width:700px){.creature-card{grid-template-columns:1fr}.creature-card img{width:min(100%,250px);max-height:360px;margin:0 auto}.creature-copy h2{text-align:center}.bestiary-shell{padding:28px 17px 65px}}.creature-card img{height:auto;max-height:360px;min-height:0}.bestiary-shell{padding:28px 17px 65px}}
+@media(max-width:700px){.creature-card{grid-template-columns:1fr}.creature-card img{width:min(100%,250px);max-height:360px;margin:0 auto}.creature-copy h2{text-align:center}.bestiary-shell{padding:28px 17px 65px}}
 body.chamber-bestiario{background-color:#101711!important;background-image:linear-gradient(180deg,rgba(9,15,11,.38),rgba(8,13,10,.72)),url("/assets/wordpress-images/e1d023cd5eb4a5b4127e.png")!important;background-size:cover;background-position:center top;background-repeat:no-repeat;background-attachment:fixed}
 @media(max-width:600px){body.chamber-bestiario{background-attachment:scroll}}
 </style>
