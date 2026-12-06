@@ -1463,3 +1463,41 @@ body *::after{
     0 4px 9px rgba(0,0,0,.98),
     0 0 14px rgba(0,0,0,.92) !important;
 }
+
+
+/* REFORÇO DIRETO DE SOMBRA — MUNDO LÍRICO, IDENTIFICAÇÃO E RODAPÉS */
+body.chamber-mundo-lirico,
+body.chamber-mundo-lirico *,
+body.chamber-mundo-lirico *::before,
+body.chamber-mundo-lirico *::after,
+body.chamber-poemas,
+body.chamber-poemas *,
+body.chamber-poemas *::before,
+body.chamber-poemas *::after,
+body.chamber-poemas-indice,
+body.chamber-poemas-indice *,
+body.chamber-poemas-indice *::before,
+body.chamber-poemas-indice *::after,
+body.chamber-salmos,
+body.chamber-salmos *,
+body.chamber-salmos *::before,
+body.chamber-salmos *::after,
+body.chamber-musicas,
+body.chamber-musicas *,
+body.chamber-musicas *::before,
+body.chamber-musicas *::after,
+body .site-footer,
+body .site-footer *,
+body .site-footer *::before,
+body .site-footer *::after,
+body .ai-entry,
+body .ai-entry *,
+body .ai-entry *::before,
+body .ai-entry *::after {
+  text-shadow:
+    0 1px 1px #000,
+    0 2px 3px #000,
+    0 3px 6px rgba(0,0,0,1),
+    0 5px 11px rgba(0,0,0,.98),
+    0 0 16px rgba(0,0,0,.95) !important;
+}
