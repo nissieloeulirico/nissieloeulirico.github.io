@@ -1584,3 +1584,65 @@ body .ai-entry *::after {
   .subacervo-nav{gap:7px;padding:8px;margin-bottom:24px}
   .subacervo-nav a{padding:8px 10px;font-size:9px}
 }
+
+
+/* FOLHA DO ACERVO: superfície comum de leitura para as obras.
+   O cenário de cada mundo permanece visível ao redor do papel. */
+.poem-entry article,
+.site-content:has(> a[aria-label*="capa" i]) > .entry-content,
+.site-content:has(> figure.wp-block-image) > .entry-content{
+  position:relative;
+  isolation:isolate;
+  max-width:850px;
+  margin:2rem auto 0;
+  padding:clamp(2rem,5vw,4.25rem) clamp(1.25rem,5.5vw,4.5rem);
+  border:1px solid rgba(126,101,69,.28);
+  border-radius:2px;
+  color:#342b22 !important;
+  background-color:#eee5d3 !important;
+  background-image:
+    radial-gradient(ellipse at 12% 8%,rgba(255,255,255,.52),transparent 38%),
+    radial-gradient(ellipse at 88% 92%,rgba(177,148,105,.10),transparent 42%),
+    repeating-linear-gradient(0deg,rgba(115,91,60,.018) 0,rgba(115,91,60,.018) 1px,transparent 1px,transparent 4px) !important;
+  box-shadow:0 18px 48px rgba(0,0,0,.32),0 2px 7px rgba(0,0,0,.18),inset 0 0 32px rgba(151,119,77,.055);
+}
+.poem-entry article *,
+.site-content:has(> a[aria-label*="capa" i]) > .entry-content *,
+.site-content:has(> figure.wp-block-image) > .entry-content *{
+  color:#342b22 !important;
+  text-shadow:none !important;
+}
+.poem-entry article p,
+.site-content:has(> a[aria-label*="capa" i]) > .entry-content p,
+.site-content:has(> figure.wp-block-image) > .entry-content p{
+  max-width:72ch;
+  line-height:1.95;
+}
+.poem-entry article h2,.poem-entry article h3,
+.site-content:has(> a[aria-label*="capa" i]) > .entry-content h2,
+.site-content:has(> a[aria-label*="capa" i]) > .entry-content h3,
+.site-content:has(> figure.wp-block-image) > .entry-content h2,
+.site-content:has(> figure.wp-block-image) > .entry-content h3{
+  color:#604a32 !important;
+}
+.poem-entry article a,
+.site-content:has(> a[aria-label*="capa" i]) > .entry-content a,
+.site-content:has(> figure.wp-block-image) > .entry-content a{
+  color:#76542e !important;
+  border-color:rgba(118,84,46,.35) !important;
+}
+.site-content:has(> a[aria-label*="capa" i]) > a[aria-label*="capa" i],
+.site-content:has(> figure.wp-block-image) > figure.wp-block-image{
+  display:none !important;
+}
+.poem-entry .poem-meta{margin-bottom:1.5rem}
+@media(max-width:600px){
+  .poem-entry article,
+  .site-content:has(> a[aria-label*="capa" i]) > .entry-content,
+  .site-content:has(> figure.wp-block-image) > .entry-content{
+    margin-top:1.25rem;
+    padding:1.6rem 1.15rem;
+    border-radius:1px;
+    box-shadow:0 10px 28px rgba(0,0,0,.28),inset 0 0 20px rgba(151,119,77,.05);
+  }
+}
