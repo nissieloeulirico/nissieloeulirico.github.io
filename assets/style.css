@@ -1388,3 +1388,64 @@ body.chamber-poemas-indice .entrance-text{
   body.chamber-poemas-indice .subacervo-nav a,
   .lyric-local-nav a{padding:8px 10px;font-size:9px}
 }
+
+
+/* CONTRASTE REAL DOS TEXTOS LIVRES: letras à frente da imagem, sem alterar fichas. */
+body.chamber-salmos .entry-title,
+body.chamber-musicas .entry-title,
+body.chamber-poemas-indice .entry-title,
+body.chamber-salmos .entry-title::before,
+body.chamber-musicas .entry-title::before,
+body.chamber-poemas-indice .entry-title::before,
+body.chamber-salmos .entry-content > p,
+body.chamber-musicas .entry-content > p,
+body.chamber-poemas-indice .entry-content > p,
+body.chamber-salmos .entry-content > h2,
+body.chamber-musicas .entry-content > h2,
+body.chamber-poemas-indice .entry-content > h2,
+body.chamber-salmos .entry-content > h3,
+body.chamber-musicas .entry-content > h3,
+body.chamber-poemas-indice .entry-content > h3,
+body.chamber-salmos .entry-content > ul,
+body.chamber-musicas .entry-content > ul,
+body.chamber-poemas-indice .entry-content > ul,
+body.chamber-salmos .entry-content > ol,
+body.chamber-musicas .entry-content > ol,
+body.chamber-poemas-indice .entry-content > ol,
+body.chamber-salmos .entry-content > .wp-block-group[style*="background-color:transparent"] p,
+body.chamber-musicas .entry-content > .wp-block-group[style*="background-color:transparent"] p,
+body.chamber-poemas-indice .entry-content > .wp-block-group[style*="background-color:transparent"] p,
+body.chamber-salmos .entrance-kicker,
+body.chamber-musicas .entrance-kicker,
+body.chamber-poemas-indice .entrance-kicker,
+body.chamber-salmos .entrance-text,
+body.chamber-musicas .entrance-text,
+body.chamber-poemas-indice .entrance-text{
+  -webkit-text-stroke:.85px rgba(0,0,0,1);
+  paint-order:stroke fill;
+  text-shadow:
+    0 1px 2px #000,
+    0 2px 5px rgba(0,0,0,1),
+    0 0 9px rgba(0,0,0,.98),
+    0 0 17px rgba(0,0,0,.88);
+}
+
+/* Templo: reforço apenas na tipografia livre do portal e nas apresentações, nunca nas fichas. */
+body.sanctuary .sanctuary-kicker,
+body.sanctuary .sanctuary-title,
+body.sanctuary .sanctuary-subtitle,
+body.sanctuary .worlds-intro small,
+body.sanctuary .worlds-intro h2,
+body.sanctuary .worlds-intro p,
+body.sanctuary .home-preservation-head small,
+body.sanctuary .home-preservation-head h2,
+body.sanctuary .home-preservation-head p,
+body.sanctuary .home-colophon p{
+  -webkit-text-stroke:.9px rgba(0,0,0,1);
+  paint-order:stroke fill;
+  text-shadow:
+    0 1px 2px #000,
+    0 2px 5px rgba(0,0,0,1),
+    0 0 10px rgba(0,0,0,.98),
+    0 0 20px rgba(0,0,0,.9);
+}
