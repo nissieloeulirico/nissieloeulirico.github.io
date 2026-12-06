@@ -239,67 +239,34 @@ O índice estruturado registra 25 obras textuais com chaves hermenêuticas indiv
 - Obra distinta de “A Rosa do Inferno — capítulo revisado”, preservado separadamente como registro antigo.
 
 
-## A Rosa do Inferno — novo texto
-- O segredo da Rosa: seção narrativa acrescentada à obra em construção.
-- Página WordPress: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/
-- Página no site técnico: https://nissieloeulirico.com.br/raiz/a-rosa-do-inferno/
-- Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/a-rosa-do-inferno/README.md
-- Preservar o texto conforme enviado, sem revisão literária. Não confundir com o antigo registro “A Rosa do Inferno — capítulo revisado”.
 
+## A Rosa do Inferno — livro em construção
+- Página principal: https://nissieloeulirico.com.br/raiz/a-rosa-do-inferno/
+- WordPress: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/
+- Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/a-rosa-do-inferno/README.md
+- Obra distinta de “A Rosa do Inferno — capítulo revisado”, preservado separadamente como registro antigo.
+- O segredo da Rosa integra a página principal como seção narrativa.
 
 ## A Rosa do Inferno — Ato 1
-- Índice do Ato 1: https://nissieloeulirico.com.br/raiz/a-rosa-do-inferno/ato-1/
-- Primeiro texto: Páginas do diário — O Pai.
-- Segundo texto: Meninas Medrosas: https://nissieloeulirico.com.br/raiz/a-rosa-do-inferno/ato-1/meninas-medrosas/
-- Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/a-rosa-do-inferno/ato-1/meninas-medrosas.md
-- A estrutura usa Atos, não capítulos. Preservar a ordem e o texto original.
+- Índice: https://nissieloeulirico.com.br/raiz/a-rosa-do-inferno/ato-1/
+- WordPress: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/
+- Estrutura em dez textos narrativos, listados uma única vez e na ordem definida:
+  1. Páginas do diário — O Pai: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/paginas-do-diario/
+  2. Meninas Medrosas: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/meninas-medrosas/
+  3. O início do fim — A Mãe: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/o-inicio-do-fim/
+  4. Aquela que se curva — Irene: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/aquela-que-se-curva/
+  5. Anjo, ou demônio?: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/anjo-ou-demonio/
+  6. Nigrum Rose: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/nigrum-rose/
+  7. O Nascimento de um demônio: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/o-nascimento-de-um-demonio/
+  8. Sem título 1 — 1 Mês Antes Do Nascimento: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/1-mes-antes-do-nascimento/
+  9. Sem título 2 — Sorriso Molhado: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/sorriso-molhado/
+  10. O sábio da floresta: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/o-sabio-da-floresta/
+- A estrutura usa Atos e textos internos, não capítulos.
 
-
-## A Rosa do Inferno — Ato 1: O início do fim
-- Ordem: Páginas do diário — O Pai; Meninas Medrosas; O início do fim — A Mãe; Aquela que se curva — Irene.
-- Índice WordPress: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/
-- O início do fim — A Mãe: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/o-inicio-do-fim/
-- Aquela que se curva — Irene: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/aquela-que-se-curva/
-- A estrutura é composta por Atos e textos internos, não por capítulos.
-
-
-## A Rosa do Inferno · Extras
-- Extras da obra: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/extras/
-- Aposento do diabo — capítulo extra, versão revisada (1924 palavras): https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/extras/aposento-do-diabo/
-- Amor, que é isso? — capítulo extra, versão revisada (1388 palavras): https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/extras/amor-que-e-isso/
-
-
-## A Rosa do Inferno · Ato 1
-- Páginas do diário — O Pai (Capítulo Revisado, 1724 palavras): https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/paginas-do-diario/
-
-
-## A Rosa do Inferno · Extras
-- Sol e lua — capítulo extra revisado (2250 palavras): https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/extras/sol-e-lua/
-- Custe o que custar — capítulo extra revisado (2919 palavras): https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/extras/custe-o-que-custar/
-
-
-## A Rosa do Inferno — Ato 1: novos textos
-- Anjo, ou demônio?: https://nissieloeulirico.com.br/raiz/a-rosa-do-inferno/ato-1/anjo-ou-demonio/
-- Nigrum Rose: https://nissieloeulirico.com.br/raiz/a-rosa-do-inferno/ato-1/nigrum-rose/
-- WordPress: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/anjo-ou-demonio/ · https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/nigrum-rose/
-- Fontes Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/a-rosa-do-inferno/ato-1/anjo-ou-demonio.md · https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/a-rosa-do-inferno/ato-1/nigrum-rose.md
-
-
-## A Rosa do Inferno — Ato 1: O Nascimento de um demônio
-- Página: https://nissieloeulirico.com.br/raiz/a-rosa-do-inferno/ato-1/o-nascimento-de-um-demonio/
-- WordPress: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/o-nascimento-de-um-demonio/
-- Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/a-rosa-do-inferno/ato-1/o-nascimento-de-um-demonio.md
-- Sétimo texto do Ato 1, após Nigrum Rose. Versão revisada, 2252 palavras.
-
-
-## A Rosa do Inferno — Ato 1: lembranças antes do nascimento
-- Sem título 1 — 1 Mês Antes Do Nascimento: https://nissieloeulirico.com.br/raiz/a-rosa-do-inferno/ato-1/1-mes-antes-do-nascimento/
-- WordPress: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/1-mes-antes-do-nascimento/
-- Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/a-rosa-do-inferno/ato-1/1-mes-antes-do-nascimento.md
-- Sem título 2 — Sorriso Molhado: https://nissieloeulirico.com.br/raiz/a-rosa-do-inferno/ato-1/sorriso-molhado/
-- WordPress: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/sorriso-molhado/
-- Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/a-rosa-do-inferno/ato-1/sorriso-molhado.md
-- O sábio da floresta: https://nissieloeulirico.com.br/raiz/a-rosa-do-inferno/ato-1/o-sabio-da-floresta/
-- WordPress: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/o-sabio-da-floresta/
-- Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/a-rosa-do-inferno/ato-1/o-sabio-da-floresta.md
-- Textos 8, 9 e 10 do Ato 1, preservados como entradas separadas.
+## A Rosa do Inferno — Extras
+- Índice: https://nissieloeulirico.com.br/raiz/a-rosa-do-inferno/extras/
+- WordPress: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/extras/
+- Aposento do diabo — 1924 palavras: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/extras/aposento-do-diabo/
+- Amor, que é isso? — 1388 palavras: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/extras/amor-que-e-isso/
+- Sol e lua — 2250 palavras: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/extras/sol-e-lua/
+- Custe o que custar — 2919 palavras: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/extras/custe-o-que-custar/
