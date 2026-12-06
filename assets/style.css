@@ -1686,3 +1686,7 @@ body.chamber-raiz .site-content:has(> .crumb):not(:has(> .subacervo-nav)) > .ent
  body.chamber-raiz main > article.site-content > .entry-content,
  body.chamber-raiz .site-content:has(> .crumb):not(:has(> .subacervo-nav)) > .entry-content{margin-top:1.25rem;padding:1.6rem 1.15rem}
 }
+
+/* Capas pertencem às apresentações, não ao espaço de leitura. */
+.poem-entry > a:has(> img){display:none !important}
+.poem-entry article{margin-top:1.5rem}
