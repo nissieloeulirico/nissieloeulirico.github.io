@@ -5,7 +5,7 @@
 <title>O Templo Central | Nissiel, O Eulírico</title>
 <meta name="description" content="O Templo Central de Nissiel, O Eulírico: quatro mundos e duas portas de travessia, entre a criação, a memória e o pensamento.">
 <meta name="author" content="Nissiel, O Eulírico"><meta name="theme-color" content="#100d13">
-<link rel="canonical" href="https://nissieloeulirico.com.br/"><link rel="stylesheet" href="/assets/style.css?v=sombras-mundo-lirico-20261206">
+<link rel="canonical" href="https://nissieloeulirico.com.br/"><link rel="stylesheet" href="/assets/style.css?v=portas-ampliacao-20261206">
 <meta property="og:type" content="website"><meta property="og:title" content="O Templo Central | Nissiel, O Eulírico"><meta property="og:description" content="Quatro mundos e duas portas de travessia. Um templo de origem, entre o pensamento e a palavra."><meta property="og:url" content="https://nissieloeulirico.com.br/">
 </head>
 <body class="sanctuary">
@@ -86,37 +86,43 @@
 <img class="sanctuary-emblem" src="/assets/wordpress-images/2a363a209b273ba3ab32.png" alt="Emblema de Nissiel, O Eulírico">
 </main>
 <footer class="site-footer"><div class="foot-title">Nissiel, O Eulírico</div><p>Entre o pensamento e a palavra.<br>Acervo literário independente de Tiago da Silva Santos.</p><p><a href="/sobre-o-autor/">Sobre o autor</a> · <a href="/portais/">Portais e Registros</a> · <a href="https://orcid.org/0009-0008-3172-7743" target="_blank" rel="noopener">ORCID</a></p><p>© 2026 Nissiel, O Eulírico. Todos os direitos reservados.</p></footer>
+
 <script>
 (function(){
-  if(window.__nissielTempleDoorViewerInstalled)return;
-  window.__nissielTempleDoorViewerInstalled=true;
+  if(window.__nissielPathEntryViewerInstalled)return;
+  window.__nissielPathEntryViewerInstalled=true;
   var box=document.createElement('div');
-  box.className='temple-door-lightbox';
-  box.setAttribute('role','dialog');
-  box.setAttribute('aria-modal','true');
-  box.setAttribute('aria-label','Visualização da porta de entrada');
-  box.innerHTML='<button class="temple-door-lightbox-close" type="button" aria-label="Fechar visualização">×</button><div class="temple-door-lightbox-content"><img alt=""><a class="temple-door-enter" href="#">Adentrar o mundo</a></div>';
+  box.className='path-entry-lightbox';
+  box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');box.setAttribute('aria-label','Apresentação do caminho');
+  box.innerHTML='<button class="path-entry-close" type="button" aria-label="Fechar apresentação">×</button><div class="path-entry-panel"><img class="path-entry-image" alt=""><div class="path-entry-copy"><small class="path-entry-kicker"></small><h2></h2><p></p><a class="path-entry-enter" href="#">Adentrar</a></div></div>';
   document.body.appendChild(box);
-  var image=box.querySelector('img'),enter=box.querySelector('.temple-door-enter'),close=box.querySelector('button'),previous=null;
-  function hide(){box.classList.remove('is-open');document.body.classList.remove('temple-door-lightbox-active');image.removeAttribute('src');enter.removeAttribute('href');if(previous)previous.focus();}
+  var image=box.querySelector('.path-entry-image'),kicker=box.querySelector('.path-entry-kicker'),title=box.querySelector('h2'),description=box.querySelector('p'),enter=box.querySelector('.path-entry-enter'),close=box.querySelector('.path-entry-close'),previous=null;
+  function hide(){box.classList.remove('is-open');document.body.classList.remove('path-entry-active');image.removeAttribute('src');image.hidden=true;enter.removeAttribute('href');if(previous)previous.focus();}
   close.addEventListener('click',hide);
   box.addEventListener('click',function(e){if(e.target===box)hide();});
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&box.classList.contains('is-open'))hide();});
   document.addEventListener('click',function(e){
-    var door=e.target.closest('.temple-portals .temple-door');
+    var door=e.target.closest('.temple-portals > .temple-door,.lyric-paths > .lyric-path,.onirico-paths > .onirico-path,.world-paths > .world-path');
     if(!door)return;
-    var img=door.querySelector('.door-image img');
-    if(!img)return;
-    e.preventDefault();
+    var img=door.querySelector('.door-image img, img');
+    var cap=door.querySelector('.door-caption');
+    var copy=door.querySelector('.onirico-path-copy,.world-path-copy,.lyric-path-copy');
+    var small=(cap&&cap.querySelector('small'))||(copy&&copy.querySelector('small'));
+    var heading=(copy&&copy.querySelector('h2'))||(cap&&cap.querySelector('strong'));
+    var para=(cap&&cap.querySelector('p'))||(copy&&copy.querySelector('p'));
+    var action=(cap&&cap.querySelector('.door-action'))||(copy&&copy.querySelector('span'));
+    var label=(small?small.textContent:'').trim();
+    if(label.indexOf('·')>=0)label=label.split('·').slice(1).join('·').trim();
+    var name=(heading?heading.textContent:'').trim()||label||'Caminho de entrada';
+    e.preventDefault();e.stopPropagation();e.stopImmediatePropagation();
     previous=door;
-    image.src=img.currentSrc||img.src;
-    image.alt=img.alt||'Imagem da porta de entrada';
+    if(img&&img.getAttribute('src')){image.src=img.currentSrc||img.src;image.alt=img.alt||name;image.hidden=false;}else{image.removeAttribute('src');image.hidden=true;}
+    kicker.textContent=label||'Caminho de travessia';title.textContent=name;
+    description.textContent=para?para.textContent.trim():'Uma passagem para conhecer este espaço.';
+    enter.textContent=action?action.textContent.trim().replace(/\s*↗\s*$/,''):('Adentrar '+name);
     enter.href=door.href;
-    enter.textContent=door.classList.contains('door-pandora')?'Adentrar os portais':door.classList.contains('door-relicario')?'Adentrar o relicário':'Adentrar o mundo';
-    box.classList.add('is-open');
-    document.body.classList.add('temple-door-lightbox-active');
-    close.focus();
-  });
+    box.classList.add('is-open');document.body.classList.add('path-entry-active');close.focus();
+  },true);
 })();
 </script>
 </body></html>
