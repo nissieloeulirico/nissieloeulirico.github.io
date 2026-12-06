@@ -290,3 +290,16 @@ O índice estruturado registra 25 obras textuais com chaves hermenêuticas indiv
 - WordPress: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/o-nascimento-de-um-demonio/
 - Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/a-rosa-do-inferno/ato-1/o-nascimento-de-um-demonio.md
 - Sétimo texto do Ato 1, após Nigrum Rose. Versão revisada, 2252 palavras.
+
+
+## A Rosa do Inferno — Ato 1: lembranças antes do nascimento
+- 1 Mês Antes Do Nascimento: https://nissieloeulirico.com.br/raiz/a-rosa-do-inferno/ato-1/1-mes-antes-do-nascimento/
+- WordPress: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/1-mes-antes-do-nascimento/
+- Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/a-rosa-do-inferno/ato-1/1-mes-antes-do-nascimento.md
+- Sorriso Molhado: https://nissieloeulirico.com.br/raiz/a-rosa-do-inferno/ato-1/sorriso-molhado/
+- WordPress: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/sorriso-molhado/
+- Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/a-rosa-do-inferno/ato-1/sorriso-molhado.md
+- O sábio da floresta: https://nissieloeulirico.com.br/raiz/a-rosa-do-inferno/ato-1/o-sabio-da-floresta/
+- WordPress: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/o-sabio-da-floresta/
+- Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/a-rosa-do-inferno/ato-1/o-sabio-da-floresta.md
+- Textos 8, 9 e 10 do Ato 1, preservados como entradas separadas.
