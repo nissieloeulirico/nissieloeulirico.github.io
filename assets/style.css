@@ -1785,3 +1785,16 @@ body.chamber-work-reading .site-content > .entry-content a{color:#76542e!importa
 .cover-lightbox-close:focus-visible{outline:2px solid #e5c994;outline-offset:3px}
 body.cover-lightbox-active{overflow:hidden}
 @media(max-width:600px){.cover-lightbox{padding:10px}.cover-lightbox img{max-width:96vw;max-height:88vh}.cover-lightbox-close{top:8px;right:8px}}
+
+
+/* Templo central: contemplar a porta antes de atravessá-la. */
+.temple-door-lightbox{position:fixed;inset:0;z-index:100000;display:flex;align-items:center;justify-content:center;padding:clamp(16px,3vw,38px);background:rgba(7,6,8,.96);backdrop-filter:blur(7px);opacity:0;visibility:hidden;transition:opacity .2s ease,visibility .2s ease}
+.temple-door-lightbox.is-open{opacity:1;visibility:visible}
+.temple-door-lightbox-content{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;width:100%;height:100%;min-height:0}
+.temple-door-lightbox img{display:block;max-width:min(92vw,1400px);max-height:calc(100vh - 112px);width:auto;height:auto;object-fit:contain;border:1px solid rgba(220,190,140,.4);box-shadow:0 14px 54px rgba(0,0,0,.65)}
+.temple-door-enter{display:inline-flex;align-items:center;justify-content:center;padding:10px 22px;border:1px solid rgba(218,190,143,.72);border-radius:3px;background:rgba(27,21,19,.92);color:#f0dfbd;font:600 .92rem/1.2 var(--serif);letter-spacing:.08em;text-decoration:none;text-transform:uppercase;box-shadow:0 5px 18px rgba(0,0,0,.42);transition:background .2s ease,border-color .2s ease,color .2s ease,transform .2s ease}
+.temple-door-enter:hover,.temple-door-enter:focus-visible{background:rgba(91,70,47,.95);border-color:#f0d7a8;color:#fff3dc;transform:translateY(-1px);outline:none}
+.temple-door-lightbox-close{position:absolute;top:14px;right:18px;width:44px;height:44px;border:1px solid rgba(240,220,185,.55);border-radius:50%;background:rgba(20,16,14,.9);color:#f3e6cf;font-size:30px;line-height:1;cursor:pointer}
+.temple-door-lightbox-close:focus-visible{outline:2px solid #e5c994;outline-offset:3px}
+body.temple-door-lightbox-active{overflow:hidden}
+@media(max-width:600px){.temple-door-lightbox{padding:12px}.temple-door-lightbox-content{gap:14px}.temple-door-lightbox img{max-width:96vw;max-height:calc(100vh - 105px)}.temple-door-enter{font-size:.82rem;padding:10px 18px}.temple-door-lightbox-close{top:8px;right:8px}}
