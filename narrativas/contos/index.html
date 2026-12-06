@@ -17,4 +17,43 @@
 
 <div class="onirico-work-door"><div class="onirico-work-layout"><a class="onirico-work-cover-link" href="https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/11/o-pai-de-familia-capa.webp" target="_blank" rel="noopener" aria-label="Ampliar capa"><img class="onirico-work-cover" src="https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/11/o-pai-de-familia-capa.webp" alt="Capa de O Pai de Família, de Nissiel, O Eulírico." loading="lazy"></a><div class="onirico-work-copy"><h3><a href="/narrativas/contos/o-pai-de-familia/">O Pai de Família</a></h3><p class="wp-block-paragraph" style="color:#eadfc8"><em>Em uma terra distante, adentrando a fria e densa floresta, é possível ver a silhueta de um homem olhando em tua direção através de uma pequena janela aberta.</em><br><br><em>A humilde casinha solitária esconde dentro de si dois cômodos. É habitada por quatro pessoas? Vejamos, façamos a conta: um casal de adultos, um casal de belas crianças e um pequeno pingo de gente, que não sabe se fica ao chão ou de pé, mas tenta e tenta.</em></p></div></div></div>
 
-<p><a style="color:#d0ad70;text-decoration:none" href="/narrativas/">← Voltar ao Acervo Onírico</a></p></div></div></section></main><footer class="site-footer"><div class="foot-title">Nissiel, O Eulírico</div><p>Entre o pensamento e a palavra.<br>Acervo literário independente.</p><p><a href="/">Templo Central</a> · <a href="/sobre-o-autor/">Sobre o autor</a> · <a href="https://orcid.org/0009-0008-3172-7743" target="_blank" rel="noopener">ORCID</a></p><p>© 2026 Nissiel, O Eulírico. Todos os direitos reservados.</p></footer></body></html>
+<p><a style="color:#d0ad70;text-decoration:none" href="/narrativas/">← Voltar ao Acervo Onírico</a></p></div></div></section></main><footer class="site-footer"><div class="foot-title">Nissiel, O Eulírico</div><p>Entre o pensamento e a palavra.<br>Acervo literário independente.</p><p><a href="/">Templo Central</a> · <a href="/sobre-o-autor/">Sobre o autor</a> · <a href="https://orcid.org/0009-0008-3172-7743" target="_blank" rel="noopener">ORCID</a></p><p>© 2026 Nissiel, O Eulírico. Todos os direitos reservados.</p></footer><script>
+(function(){
+  if(window.__nissielCoverViewerInstalled)return;
+  window.__nissielCoverViewerInstalled=true;
+  var box=document.createElement('div');
+  box.className='cover-lightbox';
+  box.setAttribute('role','dialog');
+  box.setAttribute('aria-modal','true');
+  box.setAttribute('aria-label','Visualização ampliada da capa');
+  box.innerHTML='<button class="cover-lightbox-close" type="button" aria-label="Fechar visualização">×</button><img alt="">';
+  document.body.appendChild(box);
+  var image=box.querySelector('img');
+  var close=box.querySelector('button');
+  var previous=null;
+  function hide(){
+    box.classList.remove('is-open');
+    document.body.classList.remove('cover-lightbox-active');
+    image.removeAttribute('src');
+    if(previous)previous.focus();
+  }
+  close.addEventListener('click',hide);
+  box.addEventListener('click',function(e){if(e.target===box)hide();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&box.classList.contains('is-open'))hide();});
+  document.addEventListener('click',function(e){
+    var link=e.target.closest('.tasting-cover,.onirico-work-cover-link,.creature-cover');
+    if(!link)return;
+    var img=link.querySelector('img');
+    var src=link.getAttribute('href');
+    if(!src||!img)return;
+    e.preventDefault();
+    previous=link;
+    image.src=src;
+    image.alt=img.alt||'Capa ampliada';
+    box.classList.add('is-open');
+    document.body.classList.add('cover-lightbox-active');
+    close.focus();
+  });
+})();
+</script>
+</body></html>
