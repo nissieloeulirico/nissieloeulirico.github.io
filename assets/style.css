@@ -1798,3 +1798,20 @@ body.cover-lightbox-active{overflow:hidden}
 .temple-door-lightbox-close:focus-visible{outline:2px solid #e5c994;outline-offset:3px}
 body.temple-door-lightbox-active{overflow:hidden}
 @media(max-width:600px){.temple-door-lightbox{padding:12px}.temple-door-lightbox-content{gap:14px}.temple-door-lightbox img{max-width:96vw;max-height:calc(100vh - 105px)}.temple-door-enter{font-size:.82rem;padding:10px 18px}.temple-door-lightbox-close{top:8px;right:8px}}
+
+/* Visualizador universal das portas e caminhos dos mundos. */
+.path-entry-lightbox{position:fixed;inset:0;z-index:100001;display:flex;align-items:center;justify-content:center;padding:clamp(14px,3vw,38px);background:rgba(7,6,8,.96);backdrop-filter:blur(7px);opacity:0;visibility:hidden;transition:opacity .2s ease,visibility .2s ease}
+.path-entry-lightbox.is-open{opacity:1;visibility:visible}
+.path-entry-panel{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;width:min(100%,1100px);max-height:100%;overflow:auto}
+.path-entry-image{display:block;max-width:min(92vw,1100px);max-height:68vh;width:auto;height:auto;object-fit:contain;border:1px solid rgba(220,190,140,.4);box-shadow:0 14px 54px rgba(0,0,0,.65)}
+.path-entry-image[hidden]{display:none}
+.path-entry-copy{display:flex;flex-direction:column;align-items:center;gap:9px;width:min(100%,760px);text-align:center;color:#eadfc8}
+.path-entry-kicker{color:#c9aa78;font:.72rem/1.4 var(--serif);letter-spacing:.16em;text-transform:uppercase}
+.path-entry-copy h2{margin:0;color:#f0dfbd;font:400 clamp(1.25rem,3vw,1.8rem)/1.25 var(--serif)}
+.path-entry-copy p{max-width:68ch;margin:0;color:#eadfc8;font:clamp(.9rem,1.7vw,1.05rem)/1.7 var(--serif)}
+.path-entry-enter{display:inline-flex;align-items:center;justify-content:center;margin-top:5px;padding:10px 22px;border:1px solid rgba(218,190,143,.72);border-radius:3px;background:rgba(27,21,19,.92);color:#f0dfbd;text-decoration:none;font:600 .88rem/1.2 var(--serif);letter-spacing:.08em;text-transform:uppercase;box-shadow:0 5px 18px rgba(0,0,0,.42);transition:background .2s ease,border-color .2s ease,color .2s ease,transform .2s ease}
+.path-entry-enter:hover,.path-entry-enter:focus-visible{background:rgba(91,70,47,.95);border-color:#f0d7a8;color:#fff3dc;transform:translateY(-1px);outline:none}
+.path-entry-close{position:absolute;top:14px;right:18px;width:44px;height:44px;border:1px solid rgba(240,220,185,.55);border-radius:50%;background:rgba(20,16,14,.9);color:#f3e6cf;font-size:30px;line-height:1;cursor:pointer}
+.path-entry-close:focus-visible{outline:2px solid #e5c994;outline-offset:3px}
+body.path-entry-active{overflow:hidden}
+@media(max-width:600px){.path-entry-lightbox{padding:12px}.path-entry-panel{gap:13px}.path-entry-image{max-width:96vw;max-height:58vh}.path-entry-copy p{font-size:.9rem}.path-entry-enter{font-size:.8rem;padding:10px 18px}.path-entry-close{top:8px;right:8px}}
