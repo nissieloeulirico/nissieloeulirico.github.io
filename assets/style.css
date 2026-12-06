@@ -1301,3 +1301,90 @@ body.sanctuary .temple-portals > .temple-door .door-image img{
   margin:0 !important;
   padding:0 !important;
 }
+
+
+/* Mundo Lírico: contraste dos textos sobre os fundos e menus em pequenas fichas */
+body.chamber-salmos .subacervo-nav,
+body.chamber-musicas .subacervo-nav,
+body.chamber-poemas-indice .subacervo-nav,
+.lyric-local-nav{
+  display:flex;
+  flex-wrap:wrap;
+  gap:9px;
+  margin:0 0 30px;
+  padding:10px;
+  border:1px solid rgba(205,180,139,.24);
+  border-radius:5px;
+  background:rgba(7,6,9,.62);
+  box-shadow:0 8px 24px rgba(0,0,0,.28);
+  -webkit-backdrop-filter:blur(5px);
+  backdrop-filter:blur(5px);
+}
+body.chamber-salmos .subacervo-nav a,
+body.chamber-musicas .subacervo-nav a,
+body.chamber-poemas-indice .subacervo-nav a,
+.lyric-local-nav a{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:34px;
+  padding:8px 12px;
+  border:1px solid rgba(205,180,139,.38);
+  border-radius:4px;
+  background:rgba(12,10,13,.88);
+  color:var(--gold2);
+  text-decoration:none;
+  text-shadow:0 1px 2px #000,1px 0 2px #000;
+  box-shadow:0 3px 9px rgba(0,0,0,.25);
+  transition:background .2s ease,border-color .2s ease,transform .2s ease;
+}
+body.chamber-salmos .subacervo-nav a:hover,
+body.chamber-musicas .subacervo-nav a:hover,
+body.chamber-poemas-indice .subacervo-nav a:hover,
+.lyric-local-nav a:hover{
+  background:rgba(44,34,29,.96);
+  border-color:var(--gold2);
+  transform:translateY(-1px);
+}
+body.chamber-salmos .subacervo-nav a[aria-current="page"],
+body.chamber-musicas .subacervo-nav a[aria-current="page"],
+body.chamber-poemas-indice .subacervo-nav a[aria-current="page"]{
+  background:rgba(91,70,47,.72);
+  border-color:rgba(225,196,145,.72);
+  color:#fff0d3;
+}
+body.chamber-salmos .entry-title,
+body.chamber-musicas .entry-title,
+body.chamber-poemas-indice .entry-title,
+body.chamber-salmos .entry-title:before,
+body.chamber-musicas .entry-title:before,
+body.chamber-poemas-indice .entry-title:before,
+body.chamber-salmos .entrance-kicker,
+body.chamber-musicas .entrance-kicker,
+body.chamber-poemas-indice .entrance-kicker,
+body.chamber-salmos .entrance-text,
+body.chamber-musicas .entrance-text,
+body.chamber-poemas-indice .entrance-text{
+  -webkit-text-stroke:.38px rgba(0,0,0,.92);
+  paint-order:stroke fill;
+  text-shadow:0 1px 2px rgba(0,0,0,.98),1px 1px 3px rgba(0,0,0,.95),-1px 0 2px rgba(0,0,0,.85),0 0 7px rgba(0,0,0,.5);
+}
+.lyric-path .door-caption,
+.lyric-path .door-caption small,
+.lyric-path .door-caption strong,
+.lyric-path .door-caption p,
+.lyric-path .door-caption .door-action{
+  -webkit-text-stroke:.35px rgba(0,0,0,.94);
+  paint-order:stroke fill;
+  text-shadow:0 1px 2px #000,1px 1px 3px rgba(0,0,0,.98),-1px 0 2px rgba(0,0,0,.85);
+}
+@media(max-width:600px){
+  body.chamber-salmos .subacervo-nav,
+  body.chamber-musicas .subacervo-nav,
+  body.chamber-poemas-indice .subacervo-nav,
+  .lyric-local-nav{gap:7px;padding:8px;margin-bottom:24px}
+  body.chamber-salmos .subacervo-nav a,
+  body.chamber-musicas .subacervo-nav a,
+  body.chamber-poemas-indice .subacervo-nav a,
+  .lyric-local-nav a{padding:8px 10px;font-size:9px}
+}
