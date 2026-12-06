@@ -1449,3 +1449,17 @@ body.sanctuary .home-colophon p{
     0 0 10px rgba(0,0,0,.98),
     0 0 20px rgba(0,0,0,.9);
 }
+
+
+/* SOMBRA GLOBAL E NÍTIDA: aplicada a todo texto do site, inclusive textos em fichas,
+   menus, conteúdos, botões, campos e elementos gerados por pseudo-elementos. */
+body *,
+body *::before,
+body *::after{
+  text-shadow:
+    0 1px 1px rgba(0,0,0,1),
+    0 2px 2px rgba(0,0,0,1),
+    0 3px 5px rgba(0,0,0,1),
+    0 4px 9px rgba(0,0,0,.98),
+    0 0 14px rgba(0,0,0,.92) !important;
+}
