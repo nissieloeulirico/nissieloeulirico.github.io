@@ -102,7 +102,7 @@
   box.addEventListener('click',function(e){if(e.target===box)hide();});
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&box.classList.contains('is-open'))hide();});
   function openDoor(e){
-    var door=e.target.closest('.lyric-paths .lyric-path,.onirico-paths .onirico-path,.world-paths .world-path');
+    var door=e.target.closest('.temple-portals .temple-door,.lyric-paths .lyric-path,.onirico-paths .onirico-path,.world-paths .world-path');
     if(!door)return false;
     var img=door.querySelector('.door-image img, img');
     var cap=door.querySelector('.door-caption');
@@ -130,7 +130,7 @@
   },true);
   document.addEventListener('click',function(e){
     if(e.detail===0)openDoor(e);
-    else if(e.target.closest('.lyric-paths .lyric-path,.onirico-paths .onirico-path,.world-paths .world-path'))e.preventDefault();
+    else if(e.target.closest('.temple-portals .temple-door,.lyric-paths .lyric-path,.onirico-paths .onirico-path,.world-paths .world-path'))e.preventDefault();
   },true);
 })();
 </script>
