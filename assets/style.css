@@ -2014,3 +2014,25 @@ body.book-reader-page .brand{min-width:0;margin:0}
   body.book-reader-page .header-inner{padding:10px 14px}
   .book-reader-nav a{padding:8px 10px;font-size:9px}
 }
+
+/* Retornos contextuais: entrada da obra e saída para seu mundo de origem. */
+.reader-return{display:flex;max-width:850px;margin:0 auto;position:relative;z-index:1}
+.reader-return a{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:9px 13px;border:1px solid rgba(190,158,109,.34);
+  color:var(--gold2)!important;background:rgba(16,13,19,.72);
+  font:10px var(--sans);letter-spacing:.12em;text-transform:uppercase;
+  text-decoration:none!important;transition:background .18s ease,border-color .18s ease,color .18s ease
+}
+.reader-return a:hover,.reader-return a:focus-visible{
+  color:#f0dfbd!important;background:rgba(190,158,109,.12);
+  border-color:var(--gold2)
+}
+.reader-return-start{margin:0 auto 1.15rem}
+.reader-return-end{justify-content:center;margin:2.5rem auto 0;padding-top:1.25rem;border-top:1px solid rgba(126,101,69,.25)}
+.reader-return-end a{padding:11px 16px}
+@media(max-width:600px){
+  .reader-return-start{margin-bottom:.9rem}
+  .reader-return-end{margin-top:2rem;padding-top:1rem}
+  .reader-return a{font-size:9px;letter-spacing:.09em}
+}
