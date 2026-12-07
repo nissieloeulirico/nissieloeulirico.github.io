@@ -19,9 +19,8 @@ body.chamber-poemas{--accent:#d4b28a;background-color:#171018;background-image:l
 body.chamber-contos{--accent:#bd9b70;background-color:#100d13;background-image:linear-gradient(180deg,rgba(8,7,12,.48),rgba(8,7,12,.68) 68%,rgba(16,13,19,.92) 100%),url("https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/file_0000000063fc820eb7d3afec01141152.png");background-size:cover;background-position:center top;background-repeat:no-repeat;background-attachment:fixed}
 body.chamber-novelas{--accent:#bd9b70;background-color:#100d13;background-image:linear-gradient(180deg,rgba(8,7,12,.48),rgba(8,7,12,.68) 68%,rgba(16,13,19,.92) 100%),url("https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/file_00000000ada4820e897172fbb3bb850d.png");background-size:cover;background-position:center top;background-repeat:no-repeat;background-attachment:fixed}
 @media(max-width:760px){body.chamber-contos,body.chamber-novelas{background-attachment:scroll;background-position:center top;background-size:cover}}
-@media(max-width:760px){body.chamber-narrativas{background-attachment:scroll;background-position:center top;background-size:cover}}
 body.chamber-salmos{--accent:#c9bd91;background-image:radial-gradient(ellipse at 50% 0%,rgba(128,133,112,.22),transparent 42rem),linear-gradient(180deg,#121711,#1a1b16 60%,#100d13)}body.chamber-salmos .entry-title:before{content:"Mundo lírico · Diálogo com o sagrado"}
-body.chamber-narrativas{--accent:#bd9b70;background-color:#080b14;background-image:linear-gradient(180deg,rgba(8,9,17,.38),rgba(8,9,17,.58) 58%,rgba(10,9,16,.88) 100%),url("/assets/images/world-onirico.webp");background-size:cover;background-position:center top;background-repeat:no-repeat;background-attachment:fixed}body.chamber-narrativas .entry-title:before{content:"Mundo onírico · Histórias e travessias"}
+body.chamber-narrativas{--accent:#bd9b70}body.chamber-narrativas .entry-title:before{content:"Mundo onírico · Histórias e travessias"}
 body.chamber-bestiario{--accent:#aeb58a;background-image:radial-gradient(ellipse at 50% 0%,rgba(87,111,81,.22),transparent 42rem),linear-gradient(180deg,#10170f,#182018 60%,#100d13)}body.chamber-bestiario .entry-title:before{content:"Mundo fantástico · Formas do imaginário"}
 body.chamber-escritos,body.chamber-notas{--accent:#b6a5c6;background-image:radial-gradient(ellipse at 50% 0%,rgba(106,83,132,.24),transparent 42rem),linear-gradient(180deg,#15111b,#1b1722 60%,#100d13)}body.chamber-escritos .entry-title:before,body.chamber-notas .entry-title:before{content:"Mundo filosófico · Pensamento e investigação"}
 body.chamber-musicas{--accent:#c5a0b2;background-image:radial-gradient(ellipse at 50% 0%,rgba(132,77,111,.2),transparent 42rem),linear-gradient(180deg,#171018,#21151f 60%,#100d13)}body.chamber-musicas .entry-title:before{content:"Mundo lírico · Palavra e ressonância"}
@@ -203,25 +202,24 @@ body.chamber-poemas{
 }
 
 
-/* Fundo visível do índice do Acervo Onírico. Imagem da própria porta do mundo. */
+/* Fundo do índice do Mundo Onírico: cenário próprio, no mesmo comportamento do Mundo Lírico. */
 body.chamber.chamber-narrativas{
   --accent:#bdc4d8;
   background-color:#10121c !important;
   background-image:
-    linear-gradient(180deg,rgba(7,10,18,.28) 0%,rgba(10,13,23,.42) 48%,rgba(10,12,20,.66) 100%),
+    linear-gradient(180deg,rgba(7,10,18,.30) 0%,rgba(10,13,23,.48) 55%,rgba(10,12,20,.78) 100%),
     url("/assets/images/world-onirico.webp") !important;
-  background-size:100% auto !important;
+  background-size:cover !important;
   background-position:center top !important;
   background-repeat:no-repeat !important;
   background-attachment:fixed !important;
 }
-body.chamber.chamber-narrativas .site-content{
-  background:transparent !important;
-}
+body.chamber.chamber-narrativas .onirico-world{background:transparent !important}
 @media(max-width:600px){
   body.chamber.chamber-narrativas{
     background-attachment:scroll !important;
     background-position:center top !important;
+    background-size:cover !important;
   }
 }
 
