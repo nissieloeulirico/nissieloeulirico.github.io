@@ -2075,3 +2075,37 @@ body.chamber.chamber-escritos.chamber-horizonte-inquietacoes{
     background-size:cover !important;
   }
 }
+
+
+/* Acessos complementares ao fim de cada obra: chave hermenêutica e Entrelinhas. */
+.work-resources{
+  max-width:850px;margin:2.8rem auto 1.5rem;padding:1.5rem;
+  border:1px solid rgba(190,158,109,.30);
+  background:linear-gradient(145deg,rgba(23,17,31,.94),rgba(13,11,18,.88));
+}
+.work-resources-heading{text-align:center;margin:0 auto 1.2rem;max-width:620px}
+.work-resources-kicker{
+  margin:0 0 .45rem;color:var(--gold,var(--gold2,#c8a66f));
+  font:10px var(--sans);letter-spacing:.2em;text-transform:uppercase
+}
+.work-resources-heading h2{
+  margin:0 0 .55rem;color:#f0e5d2;font:400 clamp(1.35rem,3vw,1.8rem)/1.25 var(--serif)
+}
+.work-resources-heading p{margin:0;color:#cfc2b0;font:12px/1.7 var(--sans)}
+.work-resources-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.work-resource-link{
+  display:flex;flex-direction:column;justify-content:center;gap:.45rem;min-height:84px;
+  padding:15px 17px;border:1px solid rgba(190,158,109,.32);
+  background:rgba(8,7,12,.38);text-decoration:none!important;
+  transition:background .18s ease,border-color .18s ease,transform .18s ease
+}
+.work-resource-link:hover,.work-resource-link:focus-visible{
+  background:rgba(190,158,109,.10);border-color:var(--gold2,#c8a66f);transform:translateY(-2px)
+}
+.work-resource-title{color:#e8d2a8;font:10px var(--sans);letter-spacing:.14em;text-transform:uppercase}
+.work-resource-description{color:#e5ded2;font:13px/1.55 var(--serif)}
+@media(max-width:600px){
+  .work-resources{margin:2rem auto 1rem;padding:1rem}
+  .work-resources-links{grid-template-columns:1fr}
+  .work-resource-link{min-height:70px}
+}
