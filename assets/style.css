@@ -1960,3 +1960,34 @@ body.chamber-novelas{
     background-size:cover !important;
   }
 }
+
+
+/* Fundos específicos das páginas internas do Mundo Onírico. */
+body.chamber.chamber-narrativas.chamber-contos{
+  background-color:#10121c !important;
+  background-image:
+    linear-gradient(180deg,rgba(7,10,18,.30) 0%,rgba(10,13,23,.48) 55%,rgba(10,12,20,.78) 100%),
+    url("https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/file_0000000063fc820eb7d3afec01141152.png") !important;
+  background-size:cover !important;
+  background-position:center top !important;
+  background-repeat:no-repeat !important;
+  background-attachment:fixed !important;
+}
+body.chamber.chamber-narrativas.chamber-novelas{
+  background-color:#10121c !important;
+  background-image:
+    linear-gradient(180deg,rgba(8,7,12,.38) 0%,rgba(8,7,12,.58) 58%,rgba(16,13,19,.86) 100%),
+    url("https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/file_000000008df4820e812ec2e92d9b75b7.png") !important;
+  background-size:cover !important;
+  background-position:center top !important;
+  background-repeat:no-repeat !important;
+  background-attachment:fixed !important;
+}
+@media(max-width:760px){
+  body.chamber.chamber-narrativas.chamber-contos,
+  body.chamber.chamber-narrativas.chamber-novelas{
+    background-attachment:scroll !important;
+    background-position:center top !important;
+    background-size:cover !important;
+  }
+}
