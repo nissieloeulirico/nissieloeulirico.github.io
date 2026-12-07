@@ -2296,3 +2296,30 @@ body.sanctuary .sanctuary-hero{
   background:transparent!important;
   background-image:none!important;
 }
+
+/* Portas de travessia: Caixa de Pandora e Relicário recebem seus cenários próprios. */
+body.chamber-portais{
+  --accent:#c5a6d8;
+  background-color:#100d18;
+  background-image:linear-gradient(180deg,rgba(9,7,17,.24),rgba(9,7,17,.46) 58%,rgba(16,13,24,.78) 100%),url("https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/file_00000000e864820e81c856235e0fa04b.png");
+  background-size:cover;
+  background-position:center top;
+  background-repeat:no-repeat;
+  background-attachment:fixed;
+}
+body.chamber-relicario{
+  --accent:#c5b18f;
+  background-color:#0b0d14;
+  background-image:linear-gradient(180deg,rgba(7,9,16,.22),rgba(7,9,16,.42) 58%,rgba(11,13,20,.76) 100%),url("https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/file_000000005d00820e865259f78e3a6a0f.png");
+  background-size:cover;
+  background-position:center top;
+  background-repeat:no-repeat;
+  background-attachment:fixed;
+}
+@media(max-width:760px){
+  body.chamber-portais,body.chamber-relicario{
+    background-attachment:scroll;
+    background-position:center top;
+    background-size:cover;
+  }
+}
