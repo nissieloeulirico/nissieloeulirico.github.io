@@ -221,6 +221,31 @@ body.chamber.chamber-narrativas .onirico-world{
   background-color:transparent !important;
 }
 
+/* Padronização dos seis mundos: remove somente o painel externo que envolve as portas.
+   As fichas individuais (.lyric-path, .onirico-path, .world-path e equivalentes) permanecem intactas. */
+body.chamber main,
+body.chamber .site-content,
+body.chamber .entry-content,
+body.chamber .lyric-world,
+body.chamber .onirico-world,
+body.chamber .world-shell,
+body.chamber .portal-world,
+body.chamber .relicario-world{
+  background:transparent !important;
+  border:0 !important;
+  outline:0 !important;
+  box-shadow:none !important;
+  backdrop-filter:none !important;
+}
+body.chamber .lyric-intro,
+body.chamber .onirico-intro,
+body.chamber .world-intro,
+body.chamber .portal-intro,
+body.chamber .relicario-intro{
+  background:transparent !important;
+  box-shadow:none !important;
+}
+
 /* Fundo do índice do Mundo Onírico: cenário próprio, no mesmo comportamento do Mundo Lírico. */
 body.chamber.chamber-narrativas{
   --accent:#bdc4d8;
