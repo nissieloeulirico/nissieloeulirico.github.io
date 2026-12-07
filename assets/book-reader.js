@@ -109,7 +109,7 @@
   function installReaderAppearance() {
     var body=document.body;
     if(!body||!body.classList.contains("book-reader-page"))return;
-    var key="nissiel-reader-sheet",themes=[{id:"preto",label:"Preto"},{id:"marfim",label:"Marfim"},{id:"amadeirado",label:"Amadeirado"}],saved="marfim";
+    var key="nissiel-reader-sheet-v2",themes=[{id:"preto",label:"Preto"},{id:"marfim",label:"Marfim"},{id:"amadeirado",label:"Amadeirado"}],saved="marfim";
     try{var v=localStorage.getItem(key);if(themes.some(function(t){return t.id===v;}))saved=v;}catch(e){}
     var content=document.querySelector(".site-content");if(!content)return;
     var toolbar=content.querySelector(".reader-appearance");
