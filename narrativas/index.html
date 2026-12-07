@@ -13,9 +13,9 @@
   var box=document.createElement('div');
   box.className='path-entry-lightbox';
   box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');box.setAttribute('aria-label','Apresentação do caminho');
-  box.innerHTML='<button class="path-entry-close" type="button" aria-label="Fechar apresentação">×</button><div class="path-entry-panel"><img class="path-entry-image" alt=""><div class="path-entry-copy"><small class="path-entry-kicker"></small><h2></h2><p></p><a class="path-entry-enter" href="#">Adentrar</a></div></div>';
+  box.innerHTML='<button class="path-entry-close" type="button" aria-label="Fechar apresentação">×</button><div class="path-entry-panel"><img class="path-entry-image" alt=""><div class="path-entry-copy"><a class="path-entry-enter" href="#">Adentrar</a></div></div>';
   document.body.appendChild(box);
-  var image=box.querySelector('.path-entry-image'),kicker=box.querySelector('.path-entry-kicker'),title=box.querySelector('h2'),description=box.querySelector('p'),enter=box.querySelector('.path-entry-enter'),close=box.querySelector('.path-entry-close'),previous=null;
+  var image=box.querySelector('.path-entry-image'),enter=box.querySelector('.path-entry-enter'),close=box.querySelector('.path-entry-close'),previous=null;
   function hide(){box.classList.remove('is-open');document.body.classList.remove('path-entry-active');image.removeAttribute('src');image.hidden=true;enter.removeAttribute('href');if(previous)previous.focus();}
   close.addEventListener('click',hide);
   box.addEventListener('click',function(e){if(e.target===box)hide();});
@@ -36,8 +36,6 @@
     e.preventDefault();e.stopPropagation();
     previous=door;
     if(img&&img.getAttribute('src')){image.src=img.currentSrc||img.src;image.alt=img.alt||name;image.hidden=false;}else{image.removeAttribute('src');image.hidden=true;}
-    kicker.textContent=label||'Caminho de travessia';title.textContent=name;
-    description.textContent=para?para.textContent.trim():'Uma passagem para conhecer este espaço.';
     enter.textContent=action?action.textContent.trim().replace(/\s*↗\s*$/,''):('Adentrar '+name);
     enter.href=door.href;
     box.classList.add('is-open');document.body.classList.add('path-entry-active');close.focus();
