@@ -1991,3 +1991,26 @@ body.chamber.chamber-narrativas.chamber-novelas{
     background-size:cover !important;
   }
 }
+
+/* Navegação compacta das páginas de leitura: mantém apenas o retorno ao arquivo geral. */
+body.book-reader-page .header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+body.book-reader-page .brand{min-width:0;margin:0}
+.book-reader-nav{display:flex;align-items:center;justify-content:flex-end;margin-left:auto}
+.book-reader-nav a{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:9px 14px;border:1px solid rgba(190,158,109,.38);
+  color:var(--gold2);font:10px var(--sans);letter-spacing:.14em;
+  text-transform:uppercase;text-decoration:none;white-space:nowrap;
+  transition:background .18s ease,border-color .18s ease,color .18s ease
+}
+.book-reader-nav a:hover,.book-reader-nav a:focus-visible{
+  background:rgba(190,158,109,.1);border-color:var(--gold2);color:#f0dfbd
+}
+@media(max-width:900px){
+  body.book-reader-page .header-inner{display:flex;padding:12px 18px}
+  body.book-reader-page .brand{margin:0;justify-content:flex-start}
+}
+@media(max-width:600px){
+  body.book-reader-page .header-inner{padding:10px 14px}
+  .book-reader-nav a{padding:8px 10px;font-size:9px}
+}
