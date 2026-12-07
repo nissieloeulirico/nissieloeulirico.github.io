@@ -131,7 +131,17 @@
     apply(saved,false);
   }
 
+  function installGlobalSiteTheme() {
+    if (document.querySelector('script[data-nissiel-site-theme]')) return;
+    var script=document.createElement("script");
+    script.src="/assets/site-theme.js?v=tema-global-20261207";
+    script.defer=true;
+    script.setAttribute("data-nissiel-site-theme","");
+    document.head.appendChild(script);
+  }
+
   function bootReader() {
+    installGlobalSiteTheme();
     installReaderNavigation();
     installReaderAppearance();
   }
