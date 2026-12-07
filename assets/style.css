@@ -1833,3 +1833,17 @@ body.path-entry-active{overflow:hidden}
 .onirico-path-copy,.world-path-copy{padding:15px 18px 18px!important;min-width:0!important}
 .onirico-path-copy p,.world-path-copy p{margin:0!important;color:#d8cdbd!important;font:12px/1.75 var(--sans)!important}
 @media(max-width:760px){.onirico-paths,.world-paths{grid-template-columns:minmax(0,1fr)!important;width:min(100%,560px)!important;gap:16px!important}.onirico-path .door-caption,.world-path .door-caption{gap:5px!important;padding:clamp(12px,3.5vw,18px)!important}.onirico-path .door-caption h2,.world-path .door-caption h2{font-size:clamp(1rem,4.3vw,1.35rem)!important}.onirico-path-copy,.world-path-copy{padding:13px 15px 16px!important}.world-door-glyph{font-size:clamp(5rem,22vw,8rem)}}
+
+
+/* Aviso breve de interação no Templo Central. */
+body.sanctuary .world-entry-heading .world-entry-hint{
+  display:block !important;
+  visibility:visible !important;
+  opacity:1 !important;
+  margin:8px auto 0 !important;
+  padding:5px 12px !important;
+  color:#e0cda9 !important;
+  font:600 11px/1.5 var(--sans) !important;
+  letter-spacing:.08em !important;
+  text-align:center !important;
+}
