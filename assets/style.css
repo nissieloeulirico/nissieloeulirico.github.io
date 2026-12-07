@@ -2245,3 +2245,30 @@ body.book-reader-page[data-reader-sheet="esmeralda"] .entry-content a{
   color:#f0cf79!important;
   border-color:rgba(214,180,93,.42)!important;
 }
+
+/* Correção definitiva: Esmeralda prevalece sobre as regras antigas mais específicas. */
+body.book-reader-page[data-reader-sheet="esmeralda"] .site-content > .entry-content{
+  background:#073b32!important;
+  background-image:radial-gradient(ellipse at 12% 8%,rgba(104,151,119,.12),transparent 42%),linear-gradient(145deg,#0a4438,#062d27 72%,#05251f)!important;
+  color:#e3d2a2!important;
+  border-color:rgba(214,180,93,.42)!important;
+  box-shadow:0 16px 48px rgba(0,0,0,.32),inset 0 0 34px rgba(0,0,0,.12)!important;
+}
+body.book-reader-page[data-reader-sheet="esmeralda"] .site-content > .entry-content *{
+  color:#e3d2a2!important;
+  text-shadow:none!important;
+}
+body.book-reader-page[data-reader-sheet="esmeralda"] .site-content > .entry-content h2,
+body.book-reader-page[data-reader-sheet="esmeralda"] .site-content > .entry-content h3{
+  color:#f0cf79!important;
+}
+body.book-reader-page[data-reader-sheet="esmeralda"] .site-content > .entry-content blockquote{
+  color:#e8d49e!important;
+  background:linear-gradient(90deg,rgba(214,180,93,.12),transparent)!important;
+  border-left-color:#d6b45d!important;
+}
+body.book-reader-page[data-reader-sheet="esmeralda"] .site-content > .entry-content a{
+  color:#f0cf79!important;
+  border-color:rgba(214,180,93,.42)!important;
+}
+
