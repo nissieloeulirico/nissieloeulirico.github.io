@@ -2289,3 +2289,10 @@ body.sanctuary .world-entry{
   background-image:none!important;
 }
 
+
+
+/* Templo Central: remove a película escura da apresentação, sem alterar as fichas. */
+body.sanctuary .sanctuary-hero{
+  background:transparent!important;
+  background-image:none!important;
+}
