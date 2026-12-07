@@ -109,8 +109,8 @@
   function installReaderAppearance() {
     var body=document.body;
     if(!body||!body.classList.contains("book-reader-page"))return;
-    var key="nissiel-reader-sheet-v2",themes=[{id:"preto",label:"Preto"},{id:"marfim",label:"Marfim"},{id:"amadeirado",label:"Amadeirado"}],saved="marfim";
-    try{var v=localStorage.getItem(key);if(themes.some(function(t){return t.id===v;}))saved=v;}catch(e){}
+    var key="nissiel-reader-sheet-v2",themes=[{id:"marfim",label:"Marfim"},{id:"preto",label:"Negro"},{id:"esmeralda",label:"Esmeralda"}],saved="marfim";
+    try{var v=localStorage.getItem(key);if(v==="amadeirado")v="esmeralda";if(themes.some(function(t){return t.id===v;}))saved=v;}catch(e){}
     var content=document.querySelector(".site-content");if(!content)return;
     var toolbar=content.querySelector(".reader-appearance");
     if(!toolbar){
@@ -133,7 +133,7 @@
 
   function refreshReaderStylesheet() {
     var link=document.querySelector('link[rel="stylesheet"][href*="/assets/style.css"]');
-    if(link) link.href="/assets/style.css?v=reader-sheet-fix-20261207";
+    if(link) link.href="/assets/style.css?v=reader-sheet-triad-20261207";
   }
 
   function bootReader() {
