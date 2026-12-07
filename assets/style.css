@@ -1847,3 +1847,11 @@ body.sanctuary .world-entry-heading .world-entry-hint{
   letter-spacing:.08em !important;
   text-align:center !important;
 }
+
+
+/* As chamadas de entrada ficam apenas na ampliação, não nas fichas da página. */
+.lyric-path .door-caption .door-action,
+.onirico-path .door-caption .door-action,
+.world-path .door-caption .door-action{
+  display:none !important;
+}
