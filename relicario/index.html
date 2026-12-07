@@ -21,15 +21,17 @@
 .relicario-subtitle{font:11px var(--sans);letter-spacing:.24em;text-transform:uppercase;color:#b9a17d}
 .relicario-intro p{max-width:660px;margin:22px auto 0;color:#c9bdab;font:14px/1.9 var(--sans)}
 .relicario-paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;max-width:850px;margin:0 auto}
-.relicario-path{display:flex;flex-direction:column;min-width:0;text-decoration:none!important;border:1px solid rgba(185,161,125,.3);background:rgba(12,10,14,.82);transition:transform .2s,border-color .2s;overflow:hidden}
+.relicario-path{display:flex;flex-direction:column;min-width:0;text-decoration:none!important;border:1px solid rgba(213,188,141,.58);background:rgba(13,10,16,.96);box-shadow:0 14px 34px rgba(0,0,0,.38);transition:transform .2s,border-color .2s;overflow:hidden}
 .relicario-path:hover{transform:translateY(-4px);border-color:#c9a66d}
-.relicario-symbol{display:block;height:auto;min-height:0;overflow:hidden;background:rgba(8,7,10,.65)}
-.relicario-symbol img{display:block;width:100%;height:auto;max-height:360px;object-fit:contain}
-.relicario-path-copy{padding:20px 20px 22px}
-.relicario-path small{font:9px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:#b9a17d}
-.relicario-path h2{font:400 1.65rem var(--serif);color:#eadfc8;margin:8px 0}
-.relicario-path p{font:12px/1.8 var(--sans);color:#c5b8a8;margin:0 0 15px}
-.relicario-path span{font:9px var(--sans);letter-spacing:.13em;text-transform:uppercase;color:#d8bb87}
+.relicario-path .door-image{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;background:#09070c}
+.relicario-path .door-image img{position:absolute;inset:0;display:block;width:100%;height:100%;max-width:none;max-height:none;object-fit:cover;object-position:center;margin:0;padding:0}
+.relicario-path .door-caption{position:absolute;inset:auto 0 0;z-index:2;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:clamp(5px,.8vw,9px);width:100%;box-sizing:border-box;padding:clamp(13px,2.1vw,24px);background:linear-gradient(180deg,rgba(5,4,8,0) 0%,rgba(5,4,8,.48) 23%,rgba(5,4,8,.91) 62%,rgba(5,4,8,.96) 100%);color:#f3e7d4;text-align:left;text-shadow:0 2px 9px rgba(0,0,0,.95)}
+.relicario-path .door-index{display:block;color:#e7c990;font:600 clamp(9px,.78vw,11px)/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase}
+.relicario-path .door-caption strong{display:block;max-width:100%;color:#fff0d8;font:400 clamp(1rem,1.7vw,1.35rem)/1.18 var(--serif);letter-spacing:.035em}
+.relicario-path .door-caption p{display:block;max-width:62ch;margin:0;color:#f0e5d6;font:clamp(10px,.82vw,12px)/1.45 var(--sans)}
+.relicario-path .door-action{display:inline-block;margin-top:2px;padding-bottom:3px;border-bottom:1px solid rgba(231,201,144,.72);color:#e7c990;font:9px/1.5 var(--sans);letter-spacing:.17em;text-transform:uppercase}
+.relicario-path-copy{padding:14px 18px 17px}
+.relicario-path-copy p{margin:0;color:#d8cdbd;font:12px/1.7 var(--sans)}
 .relicario-local-nav{max-width:900px;margin:0 auto 12px;padding:0 24px 18px}
 @media(max-width:760px){.relicario-paths{grid-template-columns:1fr;max-width:520px}.relicario-symbol{height:auto;min-height:0;max-height:none}.relicario-symbol img{width:100%;height:auto;max-height:360px;object-fit:contain}.relicario-world{padding:28px 17px 65px}}
 </style>
@@ -42,9 +44,47 @@
 <main><section class="relicario-world">
 <div class="relicario-intro"><div class="relicario-kicker">Porta de travessia · Memória e origem</div><h1>Relicário</h1><div class="relicario-subtitle">Raízes e Ecos</div><p>Onde o tempo repousa sob o gelo, e aquilo que ficou para trás permanece guardado. Aqui se recolhem as memórias que habitam entre as palavras e os vestígios daquilo que veio antes da forma.</p></div>
 <nav class="relicario-paths" aria-label="Acervos do Relicário">
-<a class="relicario-path" href="/entrelinhas/"><div class="relicario-symbol"><img src="https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/file_00000000a860820ea55c4f3548b5d396.png" alt="Porta de entrada de Entrelinhas, memórias de composição"></div><div class="relicario-path-copy"><small>Primeiro caminho · Memória</small><h2>Entrelinhas</h2><p>Memórias de composição: histórias, pensamentos e vestígios por trás das obras.</p><span>Adentrar as entrelinhas ↗</span></div></a>
-<a class="relicario-path" href="/raiz/"><div class="relicario-symbol"><img src="https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/file_00000000c5dc820e962a23f617aee8dc.png" alt="Porta de entrada de Raiz, arquivo de origem"></div><div class="relicario-path-copy"><small>Segundo caminho · Origem</small><h2>Raiz</h2><p>Escritos antigos, fragmentos e obras inacabadas, preservados como vestígios da escrita antes de encontrar sua forma.</p><span>Adentrar a raiz ↗</span></div></a>
+<a class="relicario-path" href="/entrelinhas/" aria-label="Percorrer Entrelinhas e entrar nas memórias de composição"><div class="door-image"><img src="https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/file_00000000a860820ea55c4f3548b5d396.png" alt="Porta de entrada de Entrelinhas, memórias de composição" loading="lazy"><div class="door-caption"><small class="door-index">Primeiro caminho · Memória</small><strong>ENTRELINHAS · MEMÓRIAS DE COMPOSIÇÃO</strong><p>Por trás de cada obra, permanecem os vestígios do caminho que a fez nascer.</p><span class="door-action">Adentrar Entrelinhas ↗</span></div></div><div class="relicario-path-copy"><p>Histórias, pensamentos, símbolos e descobertas que acompanharam a escrita, reunidos sem limitar a leitura das obras.</p></div></a>
+<a class="relicario-path" href="/raiz/" aria-label="Percorrer Raiz e entrar no arquivo de origem"><div class="door-image"><img src="https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/file_00000000c5dc820e962a23f617aee8dc.png" alt="Porta de entrada de Raiz, arquivo de origem" loading="lazy"><div class="door-caption"><small class="door-index">Segundo caminho · Origem</small><strong>RAIZ · ARQUIVO DE ORIGEM</strong><p>Antes da forma definitiva, toda escrita guarda marcas de suas primeiras raízes.</p><span class="door-action">Adentrar Raiz ↗</span></div></div><div class="relicario-path-copy"><p>Escritos antigos, fragmentos, primeiras versões e obras inacabadas, preservados próximos de sua forma original.</p></div></a>
 </nav></section></main>
 <footer class="site-footer"><div class="foot-title">Nissiel, O Eulírico</div><p>Entre o pensamento e a palavra.</p><p><a href="/">Voltar ao Templo Central</a></p><p>© 2026 Nissiel, O Eulírico. Todos os direitos reservados.</p></footer>
+<script>
+(function(){
+  if(window.__nissielPathEntryViewerInstalled)return;
+  window.__nissielPathEntryViewerInstalled=true;
+  var box=document.createElement('div');
+  box.className='path-entry-lightbox';
+  box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');box.setAttribute('aria-label','Apresentação do caminho');
+  box.innerHTML='<button class="path-entry-close" type="button" aria-label="Fechar apresentação">×</button><div class="path-entry-panel"><img class="path-entry-image" alt=""><div class="path-entry-copy"><a class="path-entry-enter" href="#">Adentrar</a></div></div>';
+  document.body.appendChild(box);
+  var image=box.querySelector('.path-entry-image'),enter=box.querySelector('.path-entry-enter'),close=box.querySelector('.path-entry-close'),previous=null;
+  function hide(){box.classList.remove('is-open');document.body.classList.remove('path-entry-active');image.removeAttribute('src');image.hidden=true;enter.removeAttribute('href');if(previous)previous.focus();}
+  close.addEventListener('click',hide);
+  box.addEventListener('click',function(e){if(e.target===box)hide();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&box.classList.contains('is-open'))hide();});
+  function openDoor(e){
+    var door=e.target.closest('.relicario-paths .relicario-path');
+    if(!door)return false;
+    var img=door.querySelector('.door-image img, img');
+    var cap=door.querySelector('.door-caption');
+    var copy=door.querySelector('.relicario-path-copy');
+    var small=cap&&cap.querySelector('small');
+    var heading=(copy&&copy.querySelector('h2'))||(cap&&cap.querySelector('strong,h2'));
+    var action=(cap&&cap.querySelector('.door-action'))||(copy&&copy.querySelector('span'));
+    var label=(small?small.textContent:'').trim();
+    if(label.indexOf('·')>=0)label=label.split('·').slice(1).join('·').trim();
+    var name=(heading?heading.textContent:'').trim()||label||'Caminho de entrada';
+    e.preventDefault();e.stopPropagation();
+    previous=door;
+    if(img&&img.getAttribute('src')){image.src=img.currentSrc||img.src;image.alt=img.alt||name;image.hidden=false;}else{image.removeAttribute('src');image.hidden=true;}
+    enter.textContent=action?action.textContent.trim().replace(/\s*↗\s*$/,''):('Adentrar '+name);
+    enter.href=door.href;
+    box.classList.add('is-open');document.body.classList.add('path-entry-active');close.focus();
+    return true;
+  }
+  document.addEventListener('pointerup',function(e){if(e.pointerType==='mouse'&&e.button!==0)return;openDoor(e);},true);
+  document.addEventListener('click',function(e){if(e.detail===0)openDoor(e);else if(e.target.closest('.relicario-paths .relicario-path'))e.preventDefault();},true);
+})();
+</script>
 <script src="/scripts/background-viewer.js?v=20261207" defer></script></body>
 </html>
