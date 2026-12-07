@@ -106,9 +106,73 @@
     }
   }
 
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", installReaderNavigation, { once: true });
-  } else {
+  function installReaderAppearance() {
+    var body = document.body;
+    if (!body || !body.classList.contains("book-reader-page")) return;
+
+    var storageKey = "nissiel-reader-theme";
+    var themes = [
+      { id: "preto", label: "Preto" },
+      { id: "marfim", label: "Marfim" },
+      { id: "amadeirado", label: "Amadeirado" }
+    ];
+    var saved = "preto";
+    try {
+      var stored = window.localStorage.getItem(storageKey);
+      if (themes.some(function (theme) { return theme.id === stored; })) saved = stored;
+    } catch (error) {}
+
+    function applyTheme(themeId, persist) {
+      if (!themes.some(function (theme) { return theme.id === themeId; })) themeId = "preto";
+      body.setAttribute("data-reader-theme", themeId);
+      toolbar.querySelectorAll("button[data-reader-theme-choice]").forEach(function (button) {
+        var selected = button.getAttribute("data-reader-theme-choice") === themeId;
+        button.setAttribute("aria-pressed", selected ? "true" : "false");
+      });
+      if (persist) {
+        try { window.localStorage.setItem(storageKey, themeId); } catch (error) {}
+      }
+    }
+
+    var content = document.querySelector(".site-content");
+    if (!content) return;
+    var toolbar = content.querySelector(".reader-appearance");
+    if (!toolbar) {
+      toolbar = document.createElement("section");
+      toolbar.className = "reader-appearance";
+      toolbar.setAttribute("aria-label", "Aparência da leitura");
+      var label = document.createElement("span");
+      label.className = "reader-appearance-label";
+      label.textContent = "Aparência";
+      var choices = document.createElement("div");
+      choices.className = "reader-appearance-choices";
+      themes.forEach(function (theme) {
+        var button = document.createElement("button");
+        button.type = "button";
+        button.textContent = theme.label;
+        button.setAttribute("data-reader-theme-choice", theme.id);
+        button.addEventListener("click", function () { applyTheme(theme.id, true); });
+        choices.appendChild(button);
+      });
+      toolbar.appendChild(label);
+      toolbar.appendChild(choices);
+      var meta = content.querySelector(".post-meta");
+      var title = content.querySelector(".entry-title, h1");
+      if (meta) meta.insertAdjacentElement("afterend", toolbar);
+      else if (title) title.insertAdjacentElement("afterend", toolbar);
+      else content.insertBefore(toolbar, content.firstChild);
+    }
+    applyTheme(saved, false);
+  }
+
+  function bootReader() {
     installReaderNavigation();
+    installReaderAppearance();
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", bootReader, { once: true });
+  } else {
+    bootReader();
   }
 })();
