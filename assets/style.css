@@ -2036,3 +2036,11 @@ body.book-reader-page .brand{min-width:0;margin:0}
   .reader-return-end{margin-top:2rem;padding-top:1rem}
   .reader-return a{font-size:9px;letter-spacing:.09em}
 }
+
+
+/* Apresentações dos territórios do Mundo Filosófico. */
+.site-content .world-kicker{margin:0 0 12px;color:#c8a66f;font:600 10px/1.5 var(--sans);letter-spacing:.22em;text-transform:uppercase}
+.site-content .world-subtitle{margin:-12px 0 28px;color:#d4bd91;font:10px/1.5 var(--sans);letter-spacing:.2em;text-transform:uppercase}
+.site-content .world-presentation{max-width:820px;margin:0 0 34px;padding:4px 0 5px 22px;border-left:1px solid rgba(200,166,111,.55);color:#d8cdbd}
+.site-content .world-presentation p{max-width:76ch;margin:0 0 1em;font:14px/1.95 var(--sans)}
+.site-content .world-presentation p:last-child{margin-bottom:0}
