@@ -131,7 +131,13 @@
     apply(saved,false);
   }
 
+  function refreshReaderStylesheet() {
+    var link=document.querySelector('link[rel="stylesheet"][href*="/assets/style.css"]');
+    if(link) link.href="/assets/style.css?v=reader-sheet-switch-20261207";
+  }
+
   function bootReader() {
+    refreshReaderStylesheet();
     installReaderNavigation();
     installReaderAppearance();
   }
