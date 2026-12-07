@@ -202,6 +202,25 @@ body.chamber-poemas{
 }
 
 
+
+/* Os mundos não recebem uma ficha externa envolvendo suas portas.
+   O cenário pertence ao fundo da página; cada caminho conserva sua própria ficha. */
+body.chamber .onirico-world,
+body.chamber .lyric-world,
+body.chamber .world-shell,
+body.chamber .portal-world,
+body.chamber .relicario-world{
+  background:transparent !important;
+  border:0 !important;
+  outline:0 !important;
+  box-shadow:none !important;
+  backdrop-filter:none !important;
+}
+body.chamber.chamber-narrativas main,
+body.chamber.chamber-narrativas .onirico-world{
+  background-color:transparent !important;
+}
+
 /* Fundo do índice do Mundo Onírico: cenário próprio, no mesmo comportamento do Mundo Lírico. */
 body.chamber.chamber-narrativas{
   --accent:#bdc4d8;
