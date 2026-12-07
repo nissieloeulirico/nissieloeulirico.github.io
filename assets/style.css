@@ -2272,3 +2272,20 @@ body.book-reader-page[data-reader-sheet="esmeralda"] .site-content > .entry-cont
   border-color:rgba(214,180,93,.42)!important;
 }
 
+/* Templo Central: clareia somente as camadas gerais do cenário.
+   As fichas/portas mantêm integralmente seus próprios fundos e contrastes. */
+body.sanctuary::before{
+  background-image:linear-gradient(rgba(8,6,10,.04),rgba(8,6,10,.12)),url("https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/11/templo-pano-de-fundo.png")!important;
+}
+body.sanctuary,
+body.sanctuary[data-site-theme],
+body.sanctuary[data-site-theme="marfim"],
+body.sanctuary[data-site-theme="preto"],
+body.sanctuary[data-site-theme="amadeirado"]{
+  background-image:linear-gradient(rgba(3,8,24,.12),rgba(3,8,24,.22)),url("https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/11/templo-central-fundo-1.png")!important;
+}
+body.sanctuary .world-entry{
+  background:transparent!important;
+  background-image:none!important;
+}
+
