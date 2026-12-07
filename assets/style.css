@@ -1934,3 +1934,29 @@ body.sanctuary .world-entry-heading .world-entry-hint{
 .world-path .door-caption .door-action{
   display:none !important;
 }
+
+
+/* Fundos conferidos na biblioteca de mídia: cada ambiente recebe sua imagem correta. */
+body.chamber.chamber-narrativas{
+  background-color:#10121c !important;
+  background-image:
+    linear-gradient(180deg,rgba(7,10,18,.30) 0%,rgba(10,13,23,.48) 55%,rgba(10,12,20,.78) 100%),
+    url("https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/file_00000000ada4820e897172fbb3bb850d.png") !important;
+  background-size:cover !important;
+  background-position:center top !important;
+  background-repeat:no-repeat !important;
+  background-attachment:fixed !important;
+}
+body.chamber-novelas{
+  background-image:
+    linear-gradient(180deg,rgba(8,7,12,.48),rgba(8,7,12,.68) 68%,rgba(16,13,19,.92) 100%),
+    url("https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/file_000000008df4820e812ec2e92d9b75b7.png") !important;
+}
+@media(max-width:760px){
+  body.chamber.chamber-narrativas,
+  body.chamber-novelas{
+    background-attachment:scroll !important;
+    background-position:center top !important;
+    background-size:cover !important;
+  }
+}
