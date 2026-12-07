@@ -2167,14 +2167,14 @@ body.book-reader-page[data-reader-sheet="marfim"] .site-content > .entry-content
 body.book-reader-page[data-reader-sheet="marfim"] .site-content > .entry-content blockquote{color:#514333!important;background:linear-gradient(90deg,rgba(139,102,61,.09),transparent)!important}
 body.book-reader-page[data-reader-sheet="marfim"] .site-content > .entry-content a{color:#79552e!important;border-color:rgba(118,84,46,.35)!important}
 
-body.book-reader-page[data-reader-sheet="amadeirado"] .site-content > .entry-content{
+body.book-reader-page[data-reader-sheet="esmeralda"] .site-content > .entry-content{
   background:#35251d!important;background-image:linear-gradient(135deg,rgba(255,220,175,.035),transparent 42%),repeating-linear-gradient(0deg,rgba(220,180,130,.025) 0,rgba(220,180,130,.025) 1px,transparent 1px,transparent 5px)!important;color:#eadcc8!important;border-color:rgba(211,177,132,.38)!important;box-shadow:0 16px 48px rgba(0,0,0,.3)!important;
 }
-body.book-reader-page[data-reader-sheet="amadeirado"] .site-content > .entry-content *{color:#eadcc8!important;text-shadow:none!important}
-body.book-reader-page[data-reader-sheet="amadeirado"] .site-content > .entry-content h2,
-body.book-reader-page[data-reader-sheet="amadeirado"] .site-content > .entry-content h3{color:#edc995!important}
-body.book-reader-page[data-reader-sheet="amadeirado"] .site-content > .entry-content blockquote{color:#e0c9a8!important;background:rgba(189,149,99,.12)!important}
-body.book-reader-page[data-reader-sheet="amadeirado"] .site-content > .entry-content a{color:#e0bd8d!important;border-color:rgba(224,189,141,.38)!important}
+body.book-reader-page[data-reader-sheet="esmeralda"] .site-content > .entry-content *{color:#eadcc8!important;text-shadow:none!important}
+body.book-reader-page[data-reader-sheet="esmeralda"] .site-content > .entry-content h2,
+body.book-reader-page[data-reader-sheet="esmeralda"] .site-content > .entry-content h3{color:#edc995!important}
+body.book-reader-page[data-reader-sheet="esmeralda"] .site-content > .entry-content blockquote{color:#e0c9a8!important;background:rgba(189,149,99,.12)!important}
+body.book-reader-page[data-reader-sheet="esmeralda"] .site-content > .entry-content a{color:#e0bd8d!important;border-color:rgba(224,189,141,.38)!important}
 @media(max-width:600px){body.book-reader-page .entry-content{padding:20px 16px;margin-top:1rem}}
 /* Tema global escolhido no Templo: camada de fundo, preservando imagens e mundos. */
 
@@ -2211,10 +2211,37 @@ body.book-reader-page[data-reader-sheet="marfim"] .entry-content *{color:#342b22
 body.book-reader-page[data-reader-sheet="marfim"] .entry-content h2,
 body.book-reader-page[data-reader-sheet="marfim"] .entry-content h3{color:#604a32!important}
 body.book-reader-page[data-reader-sheet="marfim"] .entry-content a{color:#79552e!important}
-body.book-reader-page[data-reader-sheet="amadeirado"] .entry-content{
+body.book-reader-page[data-reader-sheet="esmeralda"] .entry-content{
   background:#35251d!important;background-image:linear-gradient(135deg,rgba(255,220,175,.035),transparent 42%),repeating-linear-gradient(0deg,rgba(220,180,130,.025) 0,rgba(220,180,130,.025) 1px,transparent 1px,transparent 5px)!important;color:#eadcc8!important;border-color:rgba(211,177,132,.38)!important;box-shadow:0 16px 48px rgba(0,0,0,.3)!important;
 }
-body.book-reader-page[data-reader-sheet="amadeirado"] .entry-content *{color:#eadcc8!important;text-shadow:none!important}
-body.book-reader-page[data-reader-sheet="amadeirado"] .entry-content h2,
-body.book-reader-page[data-reader-sheet="amadeirado"] .entry-content h3{color:#edc995!important}
-body.book-reader-page[data-reader-sheet="amadeirado"] .entry-content a{color:#e0bd8d!important}
+body.book-reader-page[data-reader-sheet="esmeralda"] .entry-content *{color:#eadcc8!important;text-shadow:none!important}
+body.book-reader-page[data-reader-sheet="esmeralda"] .entry-content h2,
+body.book-reader-page[data-reader-sheet="esmeralda"] .entry-content h3{color:#edc995!important}
+body.book-reader-page[data-reader-sheet="esmeralda"] .entry-content a{color:#e0bd8d!important}
+
+
+/* Terceiro padrão oficial da folha: esmeralda profunda com tipografia dourada. */
+body.book-reader-page[data-reader-sheet="esmeralda"] .entry-content{
+  background:#073b32!important;
+  background-image:radial-gradient(ellipse at 12% 8%,rgba(104,151,119,.12),transparent 42%),linear-gradient(145deg,#0a4438,#062d27 72%,#05251f)!important;
+  color:#e3d2a2!important;
+  border-color:rgba(214,180,93,.42)!important;
+  box-shadow:0 16px 48px rgba(0,0,0,.32),inset 0 0 34px rgba(0,0,0,.12)!important;
+}
+body.book-reader-page[data-reader-sheet="esmeralda"] .entry-content *{
+  color:#e3d2a2!important;
+  text-shadow:none!important;
+}
+body.book-reader-page[data-reader-sheet="esmeralda"] .entry-content h2,
+body.book-reader-page[data-reader-sheet="esmeralda"] .entry-content h3{
+  color:#f0cf79!important;
+}
+body.book-reader-page[data-reader-sheet="esmeralda"] .entry-content blockquote{
+  color:#e8d49e!important;
+  background:linear-gradient(90deg,rgba(214,180,93,.12),transparent)!important;
+  border-left-color:#d6b45d!important;
+}
+body.book-reader-page[data-reader-sheet="esmeralda"] .entry-content a{
+  color:#f0cf79!important;
+  border-color:rgba(214,180,93,.42)!important;
+}
