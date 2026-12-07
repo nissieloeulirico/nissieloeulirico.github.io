@@ -2323,3 +2323,57 @@ body.chamber-relicario{
     background-size:cover;
   }
 }
+
+
+/* Identidade visual própria do Relicário: Entrelinhas e Raiz. */
+body.chamber.chamber-entrelinhas{
+  --accent:#c7b7a0;
+  background-color:#111018!important;
+  background-image:linear-gradient(180deg,rgba(10,9,16,.20),rgba(12,10,17,.42) 58%,rgba(12,10,17,.78) 100%),url("https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/file_000000006688820eaa9fa50255874b7b.png")!important;
+  background-size:cover!important;
+  background-position:center top!important;
+  background-repeat:no-repeat!important;
+  background-attachment:fixed!important;
+}
+body.chamber.chamber-raiz{
+  --accent:#9d9b70;
+  background-color:#0c0d0b!important;
+  background-image:linear-gradient(180deg,rgba(9,10,8,.18),rgba(10,11,8,.40) 58%,rgba(10,11,8,.78) 100%),url("https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/89725_1214x1296.png")!important;
+  background-size:cover!important;
+  background-position:center top!important;
+  background-repeat:no-repeat!important;
+  background-attachment:fixed!important;
+}
+.chamber-cover{
+  width:min(100%,1040px);
+  margin:0 auto 1.6rem;
+  overflow:hidden;
+  border:1px solid rgba(197,174,137,.42);
+  background:rgba(8,7,12,.32);
+  box-shadow:0 18px 48px rgba(0,0,0,.30);
+}
+.chamber-cover img{
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:16/9;
+  object-fit:cover;
+  object-position:center;
+}
+body.chamber-entrelinhas .site-content,
+body.chamber-raiz .site-content{
+  background:rgba(10,9,14,.16);
+}
+body.chamber-entrelinhas .entry-content,
+body.chamber-raiz .entry-content{
+  text-shadow:0 1px 8px rgba(0,0,0,.42);
+}
+@media(max-width:760px){
+  body.chamber-entrelinhas,
+  body.chamber-raiz{
+    background-attachment:scroll!important;
+    background-position:center top!important;
+    background-size:cover!important;
+  }
+  .chamber-cover{margin-bottom:1.2rem}
+}
