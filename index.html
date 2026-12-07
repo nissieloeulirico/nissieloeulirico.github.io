@@ -97,8 +97,35 @@
   box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');box.setAttribute('aria-label','Apresentação do caminho');
   box.innerHTML='<button class="path-entry-close" type="button" aria-label="Fechar apresentação">×</button><div class="path-entry-panel"><img class="path-entry-image" alt=""><div class="path-entry-copy"><a class="path-entry-enter" href="#">Adentrar</a></div></div>';
   document.body.appendChild(box);
-  var image=box.querySelector('.path-entry-image'),enter=box.querySelector('.path-entry-enter'),close=box.querySelector('.path-entry-close'),previous=null;
-  function hide(){box.classList.remove('is-open');document.body.classList.remove('path-entry-active');image.removeAttribute('src');image.hidden=true;enter.removeAttribute('href');if(previous)previous.focus();}
+  var image=box.querySelector('.path-entry-image'),enter=box.querySelector('.path-entry-enter'),close=box.querySelector('.path-entry-close'),previous=null,savedScrollY=0,savedBodyPosition='',savedBodyTop='',savedBodyWidth='',savedBodyOverflow='',savedScrollBehavior='';
+  function lockPage(){
+    savedScrollY=window.scrollY||window.pageYOffset||0;
+    savedBodyPosition=document.body.style.position;
+    savedBodyTop=document.body.style.top;
+    savedBodyWidth=document.body.style.width;
+    savedBodyOverflow=document.body.style.overflow;
+    document.body.style.position='fixed';
+    document.body.style.top=(-savedScrollY)+'px';
+    document.body.style.width='100%';
+    document.body.style.overflow='hidden';
+  }
+  function unlockPage(){
+    document.body.style.position=savedBodyPosition;
+    document.body.style.top=savedBodyTop;
+    document.body.style.width=savedBodyWidth;
+    document.body.style.overflow=savedBodyOverflow;
+    savedScrollBehavior=document.documentElement.style.scrollBehavior;
+    document.documentElement.style.scrollBehavior='auto';
+    window.scrollTo(0,savedScrollY);
+    document.documentElement.style.scrollBehavior=savedScrollBehavior;
+  }
+  function hide(){
+    if(!box.classList.contains('is-open'))return;
+    box.classList.remove('is-open');document.body.classList.remove('path-entry-active');
+    image.removeAttribute('src');image.hidden=true;enter.removeAttribute('href');
+    unlockPage();
+    if(previous)previous.focus({preventScroll:true});
+  }
   close.addEventListener('click',hide);
   box.addEventListener('click',function(e){if(e.target===box)hide();});
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&box.classList.contains('is-open'))hide();});
@@ -122,7 +149,7 @@
     var templeClass=Array.from(door.classList).find(function(c){return Object.prototype.hasOwnProperty.call(templeLabels,c);});
     enter.textContent=templeClass?templeLabels[templeClass]:(action?action.textContent.trim().replace(/\s*↗\s*$/,''):('Adentrar '+name));
     enter.href=door.href;
-    box.classList.add('is-open');document.body.classList.add('path-entry-active');close.focus();
+    lockPage();box.classList.add('is-open');document.body.classList.add('path-entry-active');close.focus({preventScroll:true});
     return true;
   }
   document.addEventListener('pointerup',function(e){
