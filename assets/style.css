@@ -2139,97 +2139,43 @@ body.chamber.chamber-escritos.chamber-horizonte-inquietacoes{
 }
 
 
-/* Seletor de aparência das páginas de leitura: preto, marfim e amadeirado. */
-.reader-appearance{
-  display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:9px 14px;
-  max-width:850px;margin:0 auto 2rem;padding:12px 15px;
-  border:1px solid rgba(190,158,109,.28);background:rgba(16,13,19,.72);
-}
-.reader-appearance-label{
-  color:var(--gold2);font:10px/1.4 var(--sans);letter-spacing:.16em;text-transform:uppercase
-}
+/* Aparência da folha de leitura: independente do fundo geral do site. */
+.reader-appearance{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:9px 14px;max-width:850px;margin:0 auto 2rem;padding:12px 15px;border:1px solid rgba(190,158,109,.28);background:rgba(16,13,19,.72)}
+.reader-appearance-label{color:var(--gold2);font:10px/1.4 var(--sans);letter-spacing:.16em;text-transform:uppercase}
 .reader-appearance-choices{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:7px}
-.reader-appearance button{
-  appearance:none;padding:7px 12px;border:1px solid rgba(190,158,109,.38);
-  border-radius:2px;background:rgba(8,7,12,.42);color:#e7d9c2;
-  font:10px/1.3 var(--sans);letter-spacing:.07em;cursor:pointer;
-  transition:background .18s ease,border-color .18s ease,color .18s ease
-}
-.reader-appearance button[aria-pressed="true"]{
-  border-color:#d5bc8d;background:rgba(190,158,109,.2);color:#fff0d4
-}
+.reader-appearance button{appearance:none;padding:7px 12px;border:1px solid rgba(190,158,109,.38);border-radius:2px;background:rgba(8,7,12,.42);color:#e7d9c2;font:10px/1.3 var(--sans);letter-spacing:.07em;cursor:pointer}
+.reader-appearance button[aria-pressed="true"]{border-color:#d5bc8d;background:rgba(190,158,109,.2);color:#fff0d4}
 .reader-appearance button:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
-@media(max-width:600px){
-  .reader-appearance{gap:8px;margin-bottom:1.5rem;padding:10px}
-  .reader-appearance-choices{width:100%}
-  .reader-appearance button{flex:1;padding:8px 7px;font-size:9px}
-}
-
-/* Preto: leitura noturna profunda. */
-body.book-reader-page[data-reader-theme="preto"]{
-  --paper:#e9dfce;--gold:#b89562;--gold2:#d5bc8d;--muted:#a99c8b;
-  background-color:#080808!important;color:#e9dfce!important;
-  background-image:radial-gradient(ellipse at 50% 0%,rgba(70,62,54,.12),transparent 52rem),linear-gradient(180deg,#080808,#111 55%,#080808)!important;
-}
-body.book-reader-page[data-reader-theme="preto"] .site-header{background:rgba(8,8,8,.96)}
-body.book-reader-page[data-reader-theme="preto"] .site-footer{background:linear-gradient(180deg,#141414,#080808);color:#bfb7aa}
-body.book-reader-page[data-reader-theme="preto"] .entry-title{color:#f0e8dc}
-body.book-reader-page[data-reader-theme="preto"] .entry-content{color:#e2d8c8}
-body.book-reader-page[data-reader-theme="preto"] .entry-content h2,
-body.book-reader-page[data-reader-theme="preto"] .entry-content h3{color:#e1c99f}
-body.book-reader-page[data-reader-theme="preto"] .reader-appearance{background:rgba(8,8,8,.82)}
-
-/* Marfim: fundo claro, texto escuro e contraste confortável. */
-body.book-reader-page[data-reader-theme="marfim"]{
-  --paper:#342b23;--gold:#8b663d;--gold2:#76532f;--muted:#716657;--line:rgba(94,72,48,.24);
-  background:#f3eddf!important;color:#342b23!important;background-image:none!important;
-}
-body.book-reader-page[data-reader-theme="marfim"]:before{opacity:.035;background-image:radial-gradient(rgba(95,75,48,.22) .55px,transparent .7px)}
-body.book-reader-page[data-reader-theme="marfim"] .site-header{background:rgba(243,237,223,.97);border-color:rgba(94,72,48,.22)}
-body.book-reader-page[data-reader-theme="marfim"] .brand,
-body.book-reader-page[data-reader-theme="marfim"] .brand-name{color:#342b23}
-body.book-reader-page[data-reader-theme="marfim"] .brand-sub,
-body.book-reader-page[data-reader-theme="marfim"] .main-nav a{color:#66513b}
-body.book-reader-page[data-reader-theme="marfim"] .brand-mark{border-color:#8b663d;color:#76532f}
-body.book-reader-page[data-reader-theme="marfim"] .site-content{color:#342b23}
-body.book-reader-page[data-reader-theme="marfim"] .entry-title{color:#30271f}
-body.book-reader-page[data-reader-theme="marfim"] .entry-title:after{background:linear-gradient(90deg,#9b7448,transparent)}
-body.book-reader-page[data-reader-theme="marfim"] .post-meta{color:#78664f}
-body.book-reader-page[data-reader-theme="marfim"] .entry-content{color:#342b23}
-body.book-reader-page[data-reader-theme="marfim"] .entry-content h2,
-body.book-reader-page[data-reader-theme="marfim"] .entry-content h3{color:#674b2e}
-body.book-reader-page[data-reader-theme="marfim"] .entry-content blockquote{color:#514333}
-body.book-reader-page[data-reader-theme="marfim"] a{color:#79552e}
-body.book-reader-page[data-reader-theme="marfim"] .reader-return a{background:rgba(255,255,255,.58);color:#684a2c!important;border-color:rgba(94,72,48,.32)}
-body.book-reader-page[data-reader-theme="marfim"] .reader-appearance{background:rgba(255,255,255,.56);border-color:rgba(94,72,48,.24)}
-body.book-reader-page[data-reader-theme="marfim"] .reader-appearance-label{color:#684a2c}
-body.book-reader-page[data-reader-theme="marfim"] .reader-appearance button{background:rgba(255,255,255,.72);color:#493a2b;border-color:rgba(94,72,48,.3)}
-body.book-reader-page[data-reader-theme="marfim"] .reader-appearance button[aria-pressed="true"]{background:#e4d6bd;border-color:#8b663d;color:#38291c}
-body.book-reader-page[data-reader-theme="marfim"] .work-resources{background:linear-gradient(145deg,#e7ddca,#f7f1e5);border-color:rgba(94,72,48,.3)}
-body.book-reader-page[data-reader-theme="marfim"] .work-resources-heading h2{color:#342b23}
-body.book-reader-page[data-reader-theme="marfim"] .work-resources-heading p,
-body.book-reader-page[data-reader-theme="marfim"] .work-resource-description{color:#514333}
-body.book-reader-page[data-reader-theme="marfim"] .work-resource-link{background:rgba(255,255,255,.42);border-color:rgba(94,72,48,.25)}
-body.book-reader-page[data-reader-theme="marfim"] .work-resource-title{color:#684a2c}
-body.book-reader-page[data-reader-theme="marfim"] .site-footer{background:linear-gradient(180deg,#e8decc,#f3eddf);color:#5c4c3b;border-color:rgba(94,72,48,.22)}
-body.book-reader-page[data-reader-theme="marfim"] .site-footer a{color:#79552e}
-
-/* Amadeirado: castanho profundo, quente, sem perder a leitura clara. */
-body.book-reader-page[data-reader-theme="amadeirado"]{
-  --paper:#eadcc8;--gold:#bd9563;--gold2:#e0bd8d;--muted:#c0a98e;--line:rgba(211,177,132,.24);
-  background:#35251d!important;color:#eadcc8!important;
-  background-image:radial-gradient(ellipse at 50% 0%,rgba(155,104,65,.22),transparent 52rem),linear-gradient(180deg,#302119,#493226 55%,#302119)!important;
-}
-body.book-reader-page[data-reader-theme="amadeirado"] .site-header{background:rgba(48,32,24,.96)}
-body.book-reader-page[data-reader-theme="amadeirado"] .brand,
-body.book-reader-page[data-reader-theme="amadeirado"] .brand-name{color:#eadcc8}
-body.book-reader-page[data-reader-theme="amadeirado"] .main-nav a{color:#d9c5a8}
-body.book-reader-page[data-reader-theme="amadeirado"] .entry-title{color:#f4e6d0}
-body.book-reader-page[data-reader-theme="amadeirado"] .entry-content{color:#eadcc8}
-body.book-reader-page[data-reader-theme="amadeirado"] .entry-content h2,
-body.book-reader-page[data-reader-theme="amadeirado"] .entry-content h3{color:#edc995}
-body.book-reader-page[data-reader-theme="amadeirado"] .reader-appearance{background:rgba(37,24,18,.78)}
-body.book-reader-page[data-reader-theme="amadeirado"] .reader-appearance button{background:rgba(27,17,13,.55);color:#eadcc8}
-body.book-reader-page[data-reader-theme="amadeirado"] .reader-appearance button[aria-pressed="true"]{background:rgba(189,149,99,.24);border-color:#e0bd8d;color:#fff0d4}
-body.book-reader-page[data-reader-theme="amadeirado"] .site-footer{background:linear-gradient(180deg,#493226,#302119);color:#d4c0a4}
-body.book-reader-page[data-reader-theme="amadeirado"] .work-resources{background:linear-gradient(145deg,rgba(61,40,29,.96),rgba(39,26,20,.94))}
+@media(max-width:600px){.reader-appearance{gap:8px;margin-bottom:1.5rem;padding:10px}.reader-appearance-choices{width:100%}.reader-appearance button{flex:1;padding:8px 7px;font-size:9px}}
+body.book-reader-page .entry-content{max-width:850px;margin:1.5rem auto 0;padding:clamp(22px,4vw,48px);border:1px solid rgba(190,158,109,.24);box-shadow:0 16px 48px rgba(0,0,0,.18);transition:background .2s ease,color .2s ease,border-color .2s ease}
+body.book-reader-page[data-reader-sheet="preto"] .entry-content{background:#090909;color:#e9dfce;border-color:rgba(190,158,109,.22)}
+body.book-reader-page[data-reader-sheet="preto"] .entry-content h2,body.book-reader-page[data-reader-sheet="preto"] .entry-content h3{color:#e1c99f}
+body.book-reader-page[data-reader-sheet="marfim"] .entry-content{background:#f3eddf;color:#342b23;border-color:rgba(94,72,48,.28);box-shadow:0 16px 48px rgba(0,0,0,.12)}
+body.book-reader-page[data-reader-sheet="marfim"] .entry-content h2,body.book-reader-page[data-reader-sheet="marfim"] .entry-content h3{color:#674b2e}
+body.book-reader-page[data-reader-sheet="marfim"] .entry-content blockquote{color:#514333;background:linear-gradient(90deg,rgba(139,102,61,.09),transparent)}
+body.book-reader-page[data-reader-sheet="marfim"] .entry-content a{color:#79552e}
+body.book-reader-page[data-reader-sheet="amadeirado"] .entry-content{background:#35251d;color:#eadcc8;border-color:rgba(211,177,132,.28);box-shadow:0 16px 48px rgba(0,0,0,.22)}
+body.book-reader-page[data-reader-sheet="amadeirado"] .entry-content h2,body.book-reader-page[data-reader-sheet="amadeirado"] .entry-content h3{color:#edc995}
+body.book-reader-page[data-reader-sheet="amadeirado"] .entry-content blockquote{color:#e0c9a8;background:linear-gradient(90deg,rgba(189,149,99,.12),transparent)}
+body.book-reader-page[data-reader-sheet="amadeirado"] .entry-content a{color:#e0bd8d}
+@media(max-width:600px){body.book-reader-page .entry-content{padding:20px 16px;margin-top:1rem}}
+/* Tema global escolhido no Templo: camada de fundo, preservando imagens e mundos. */
+body[data-site-theme="preto"]{background-color:#080808!important}
+body[data-site-theme="marfim"]{background-color:#d8cbb4!important}
+body[data-site-theme="amadeirado"]{background-color:#513a2b!important}
+body[data-site-theme="preto"] .site-header{background-color:rgba(8,8,8,.94)!important}
+body[data-site-theme="marfim"] .site-header{background-color:rgba(229,218,197,.94)!important;border-color:rgba(94,72,48,.3)!important}
+body[data-site-theme="amadeirado"] .site-header{background-color:rgba(48,32,24,.94)!important}
+body[data-site-theme="marfim"] .site-header .brand,body[data-site-theme="marfim"] .site-header .brand-name,body[data-site-theme="marfim"] .site-header .main-nav a{color:#493a2b!important}
+body[data-site-theme="amadeirado"] .site-header .brand,body[data-site-theme="amadeirado"] .site-header .brand-name,body[data-site-theme="amadeirado"] .site-header .main-nav a{color:#eadcc8!important}
+body[data-site-theme="marfim"] .site-footer{background:linear-gradient(180deg,#e8decc,#d8cbb4)!important;color:#514333;border-color:rgba(94,72,48,.25)}
+body[data-site-theme="amadeirado"] .site-footer{background:linear-gradient(180deg,#493226,#302119)!important;color:#d4c0a4}
+body[data-site-theme="preto"] .site-footer{background:linear-gradient(180deg,#141414,#080808)!important;color:#bfb7aa}
+.site-theme-picker{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:10px;margin:26px auto 0;padding:14px 16px;width:min(100%,620px);border:1px solid rgba(213,188,141,.35);background:rgba(8,7,12,.72);backdrop-filter:blur(8px)}
+.site-theme-picker-label{width:100%;font:10px var(--sans);letter-spacing:.18em;text-transform:uppercase;color:#e0c99f}
+.site-theme-picker button{appearance:none;min-width:105px;padding:9px 13px;border:1px solid rgba(213,188,141,.45);background:rgba(8,7,12,.58);color:#f0e5d2;font:10px var(--sans);letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
+.site-theme-picker button[aria-pressed="true"]{background:rgba(213,188,141,.24);border-color:#e0c99f;color:#fff4df}
+body[data-site-theme="marfim"] .site-theme-picker{background:rgba(243,237,223,.94);border-color:rgba(94,72,48,.35)}
+body[data-site-theme="marfim"] .site-theme-picker-label{color:#493a2b}
+body[data-site-theme="marfim"] .site-theme-picker button{background:#e6dcc8;color:#493a2b;border-color:#9b805f}
+body[data-site-theme="marfim"] .site-theme-picker button[aria-pressed="true"]{background:#cdbb9d;color:#30271f}
