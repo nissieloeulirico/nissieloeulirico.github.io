@@ -2046,19 +2046,30 @@ body.book-reader-page .brand{min-width:0;margin:0}
 .site-content .world-presentation p:last-child{margin-bottom:0}
 
 
-/* Fundo próprio do território Arquitetura do Real. */
+/* Fundos próprios dos dois territórios do Mundo Filosófico. */
 body.chamber.chamber-escritos.chamber-arquitetura-real{
   background-color:#101019 !important;
   background-image:
     linear-gradient(180deg,rgba(8,9,16,.48) 0%,rgba(10,11,19,.64) 48%,rgba(10,10,17,.88) 100%),
-    url("https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/file_00000000a7f8820e92f4e345cf19924f.png") !important;
+    url("https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/file_000000001a60820eb097643f2ffeb714.png") !important;
+  background-size:cover !important;
+  background-position:center top !important;
+  background-repeat:no-repeat !important;
+  background-attachment:fixed !important;
+}
+body.chamber.chamber-escritos.chamber-horizonte-inquietacoes{
+  background-color:#101019 !important;
+  background-image:
+    linear-gradient(180deg,rgba(8,9,16,.42) 0%,rgba(10,11,19,.60) 48%,rgba(10,10,17,.86) 100%),
+    url("https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/file_000000001a60820eb097643f2ffeb714.png") !important;
   background-size:cover !important;
   background-position:center top !important;
   background-repeat:no-repeat !important;
   background-attachment:fixed !important;
 }
 @media(max-width:760px){
-  body.chamber.chamber-escritos.chamber-arquitetura-real{
+  body.chamber.chamber-escritos.chamber-arquitetura-real,
+  body.chamber.chamber-escritos.chamber-horizonte-inquietacoes{
     background-attachment:scroll !important;
     background-position:center top !important;
     background-size:cover !important;
