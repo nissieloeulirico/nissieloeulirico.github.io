@@ -2177,3 +2177,44 @@ body.book-reader-page[data-reader-sheet="amadeirado"] .site-content > .entry-con
 body.book-reader-page[data-reader-sheet="amadeirado"] .site-content > .entry-content a{color:#e0bd8d!important;border-color:rgba(224,189,141,.38)!important}
 @media(max-width:600px){body.book-reader-page .entry-content{padding:20px 16px;margin-top:1rem}}
 /* Tema global escolhido no Templo: camada de fundo, preservando imagens e mundos. */
+
+
+/* Correção definitiva: Templo Central em azul-escuro, sem tema persistente. */
+html:has(body.sanctuary){background:#080d1a!important}
+body.sanctuary,
+body.sanctuary[data-site-theme],
+body.sanctuary[data-site-theme="marfim"],
+body.sanctuary[data-site-theme="preto"],
+body.sanctuary[data-site-theme="amadeirado"]{
+  background-color:#080d1a!important;
+  background-image:linear-gradient(rgba(3,8,24,.76),rgba(3,8,24,.84)),url("https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/11/templo-central-fundo-1.png")!important;
+  background-size:cover,contain!important;
+  background-position:center center,center center!important;
+  background-repeat:no-repeat,no-repeat!important;
+  background-attachment:fixed,fixed!important;
+}
+body.sanctuary .sanctuary-hero{background:linear-gradient(180deg,rgba(3,8,24,.38),rgba(3,8,24,.62))!important}
+body.sanctuary .world-entry{background:linear-gradient(180deg,rgba(4,9,25,.82),rgba(4,9,25,.72) 55%,rgba(4,9,25,.86))!important}
+
+/* Atributo aplicado no body pelo seletor da folha, sem depender da estrutura interna do conteúdo. */
+body.book-reader-page[data-reader-sheet="preto"] .entry-content{
+  background:#090b12!important;background-image:none!important;color:#e9dfce!important;border-color:rgba(145,158,190,.34)!important;box-shadow:0 16px 48px rgba(0,0,0,.28)!important;
+}
+body.book-reader-page[data-reader-sheet="preto"] .entry-content *{color:#e9dfce!important;text-shadow:none!important}
+body.book-reader-page[data-reader-sheet="preto"] .entry-content h2,
+body.book-reader-page[data-reader-sheet="preto"] .entry-content h3{color:#cbd5ed!important}
+body.book-reader-page[data-reader-sheet="preto"] .entry-content a{color:#c5d2f2!important}
+body.book-reader-page[data-reader-sheet="marfim"] .entry-content{
+  background:#eee5d3!important;background-image:radial-gradient(ellipse at 12% 8%,rgba(255,255,255,.52),transparent 38%),radial-gradient(ellipse at 88% 92%,rgba(177,148,105,.10),transparent 42%),repeating-linear-gradient(0deg,rgba(115,91,60,.018) 0,rgba(115,91,60,.018) 1px,transparent 1px,transparent 4px)!important;color:#342b22!important;border-color:rgba(126,101,69,.28)!important;box-shadow:0 18px 48px rgba(0,0,0,.32),0 2px 7px rgba(0,0,0,.18),inset 0 0 32px rgba(151,119,77,.055)!important;
+}
+body.book-reader-page[data-reader-sheet="marfim"] .entry-content *{color:#342b22!important;text-shadow:none!important}
+body.book-reader-page[data-reader-sheet="marfim"] .entry-content h2,
+body.book-reader-page[data-reader-sheet="marfim"] .entry-content h3{color:#604a32!important}
+body.book-reader-page[data-reader-sheet="marfim"] .entry-content a{color:#79552e!important}
+body.book-reader-page[data-reader-sheet="amadeirado"] .entry-content{
+  background:#35251d!important;background-image:linear-gradient(135deg,rgba(255,220,175,.035),transparent 42%),repeating-linear-gradient(0deg,rgba(220,180,130,.025) 0,rgba(220,180,130,.025) 1px,transparent 1px,transparent 5px)!important;color:#eadcc8!important;border-color:rgba(211,177,132,.38)!important;box-shadow:0 16px 48px rgba(0,0,0,.3)!important;
+}
+body.book-reader-page[data-reader-sheet="amadeirado"] .entry-content *{color:#eadcc8!important;text-shadow:none!important}
+body.book-reader-page[data-reader-sheet="amadeirado"] .entry-content h2,
+body.book-reader-page[data-reader-sheet="amadeirado"] .entry-content h3{color:#edc995!important}
+body.book-reader-page[data-reader-sheet="amadeirado"] .entry-content a{color:#e0bd8d!important}
