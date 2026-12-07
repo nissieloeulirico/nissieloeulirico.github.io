@@ -110,7 +110,7 @@
     var body=document.body;
     if(!body||!body.classList.contains("book-reader-page"))return;
     var key="nissiel-reader-sheet-v2",themes=[{id:"marfim",label:"Marfim"},{id:"preto",label:"Negro"},{id:"esmeralda",label:"Esmeralda"}],saved="marfim";
-    try{var v=localStorage.getItem(key);if(v==="amadeirado")v="esmeralda";if(themes.some(function(t){return t.id===v;}))saved=v;}catch(e){}
+    try{var v=localStorage.getItem(key);if(v==="amadeirado"){v="esmeralda";try{localStorage.setItem(key,v);}catch(e){}}if(themes.some(function(t){return t.id===v;}))saved=v;}catch(e){}
     var content=document.querySelector(".site-content");if(!content)return;
     var toolbar=content.querySelector(".reader-appearance");
     if(!toolbar){
@@ -121,6 +121,19 @@
       toolbar.appendChild(choices);
       var meta=content.querySelector(".post-meta"),title=content.querySelector(".entry-title,h1");
       if(meta)meta.insertAdjacentElement("afterend",toolbar);else if(title)title.insertAdjacentElement("afterend",toolbar);else content.insertBefore(toolbar,content.firstChild);
+    }
+    /* Recria os botões mesmo quando a página já contém uma barra antiga. */
+    var currentChoices=toolbar.querySelector(".reader-appearance-choices");
+    if(currentChoices){
+      currentChoices.innerHTML="";
+      themes.forEach(function(t){
+        var button=document.createElement("button");
+        button.type="button";
+        button.textContent=t.label;
+        button.setAttribute("data-reader-theme-choice",t.id);
+        button.addEventListener("click",function(){apply(t.id,true);});
+        currentChoices.appendChild(button);
+      });
     }
     function apply(id,persist){
       if(!themes.some(function(t){return t.id===id;}))id="preto";
@@ -133,7 +146,7 @@
 
   function refreshReaderStylesheet() {
     var link=document.querySelector('link[rel="stylesheet"][href*="/assets/style.css"]');
-    if(link) link.href="/assets/style.css?v=reader-sheet-triad-20261207";
+    if(link) link.href="/assets/style.css?v=reader-sheet-final-20261207";
   }
 
   function bootReader() {
